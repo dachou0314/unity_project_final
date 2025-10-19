@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0df06b88f706aef479f054d7b2c57d22, type: 3}
+  m_Name: Scorching_II
+  m_EditorClassIdentifier: 
+  effectId: Scorching_II
+  skillName: "\u7126\u707C II"
+  description: "\u64C1\u6709\u706B\u5C6C\u6027\u6301\u7E8C\u6027\u72C0\u614B\uFF08\u5982
+    \u71C3\u71D2\u3001\u696D\u706B\u3001\u5929\u7167\uFF09\u6642\uFF0C\u5176\u8A72\u72C0\u614B\u7684\u6548\u679C\u984D\u5916\u89F8\u767C
+    1 \u6B21\uFF0C\u4E26\u5EF6\u9577\u8A72\u72C0\u614B 1 \u56DE\u5408\u3002"
+  effectType: 1
+  effectClassification: 2
+  affectsDamageFormula: 0
+  damagePerTurn: 0
+  defenseModifier: 0
+  chakraChange: 0
+  damageMultiplier: 1
+  healthRestore: 0
+  chakraRestore: 0
+  formulaHint: "\u7576\u76EE\u6A19\u6216\u65BD\u8853\u8005\u64C1\u6709\u4EFB\u4E00\u706B\u5C6C\u6027\u6301\u7E8C\u6027\u72C0\u614B\uFF08\u4F8B\uFF1A\u71C3\u71D2\u3001\u696D\u706B\u3001\u5929\u7167\uFF09\uFF0C\u8A72\u72C0\u614B\u5728\u89F8\u767C\u6642\u984D\u5916\u57F7\u884C\u4E00\u6B21\uFF0C\u4E14\u984D\u5916\u5EF6\u9577\u8A72\u72C0\u614B
+    1 \u56DE\u5408\uFF08\u5EF6\u9577 1 \u56DE\u5408\uFF09\u3002\u6B64\u5EF6\u9577\u8207\u984D\u5916\u89F8\u767C\u7686\u7531\u6230\u9B25\u6D41\u7A0B\u5224\u5B9A\u4E26\u57F7\u884C\u3002"
+  icon: {fileID: 0}

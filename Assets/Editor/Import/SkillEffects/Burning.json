@@ -1,0 +1,17 @@
+﻿{
+    "effectId": "Burning",
+    "skillName": "燃燒",
+    "description": "有該狀態的敵人在進入其回合時會先受到 10 點無來源傷害（每回合）。",
+    "effectType": "DamageOverTime",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 10,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此為無來源 DOT，每回合造成固定 10 點傷害，應在回合開始階段直接扣血（不受減傷影響）。",
+    "icon": null,
+    "notes": "Runtime：在回合開始時檢查目標身上是否有此 effect，若有則直接造成 damagePerTurn 的無來源傷害並處理回合遞減。"
+}

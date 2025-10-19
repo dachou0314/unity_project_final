@@ -1,0 +1,516 @@
+﻿{
+    "jutsuId": "fire_11",
+    "displayName": "火遁·灰積燒",
+    "element": "Fire",
+    "category": "Special",
+    "sealSequence": [
+        "巳",
+        "子",
+        "寅"
+    ],
+    "sealTimeLimit": 18.0,
+    "designNotes": "對全體敵人施加灰燼覆蓋；若施術者持有查克拉刀(item_5)，可把灰燼覆蓋的回合數轉換成等量的爆炸觸發（runtime 需依剩餘回合數觸發多次爆炸並套用下列加成/減耗規則）。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 0,
+            "chakraCost": 35,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_Once",
+            "hitCount": 1,
+            "displayShort": "對全體敵人施加【灰燼覆蓋】(2回合)。若自身有查克拉刀，將灰燼覆蓋回合數清除並轉換為爆炸發動次數。",
+            "displayFull": "Lv1：對全體敵人施加【灰燼覆蓋】(2回合)。若自身擁有【查克拉刀】，將灰燼覆蓋的回合數清除並轉換成等量的【爆炸】發動次數。消耗 35 CP。",
+            "descriptionTemplate": "對全體敵人施加 {ash} {ashDur} 回合。若施術者有查克拉刀，灰燼回合數會轉為爆炸發動次數。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "ash",
+                    "value": "灰燼覆蓋"
+                },
+                {
+                    "key": "ashDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "AshCover",
+                    "mode": "AsDebuff",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "BeforeDamage",
+                    "notes": "在攻擊前對目標施加 灰燼覆蓋 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHasItem",
+                        "statusId": "AshCover",
+                        "itemId": "item_5"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 0,
+                            "hasStatusUseAlternate": false,
+                            "hasStatusChecksList": [
+                                "Burning",
+                                "Hellfire",
+                                "Amaterasu"
+                            ],
+                            "damagePerStatusIfHasList": [
+                                30,
+                                150,
+                                300
+                            ],
+                            "statusToReduceIfHas": [
+                                "Burning",
+                                "Hellfire",
+                                ""
+                            ],
+                            "statusReduceAmountIfHas": [
+                                1,
+                                1,
+                                0
+                            ],
+                            "applyToCaster": false,
+                            "timing": "BeforeDamage",
+                            "removeTargetStatusAfterComputed": "AshCover",
+                            "notes": "若施術者持有 item_5 (查克拉刀) 且目標有 AshCover：runtime 讀取目標 AshCover 的剩餘回合 R，移除該狀態，並對該目標觸發 R 次 Explosion。對每次 Explosion，若目標有下列狀態，請分別套用加傷與回合減少：Burning +30 (並 -1 Burning)、Hellfire +150 (並 -1 Hellfire)、Amaterasu +300 (不消耗回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 2,
+            "basePower": 0,
+            "chakraCost": 40,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_Once",
+            "hitCount": 1,
+            "displayShort": "對全體敵人施加【灰燼覆蓋】(2回合) 並施加【燃燒】(2回合)。若有查克拉刀，轉換灰燼回合為爆炸次數。",
+            "displayFull": "Lv2：對全體敵人施加【灰燼覆蓋】(2回合) 後施加【燃燒】(2回合)。若自身擁有【查克拉刀】，將灰燼覆蓋的回合數清除並轉換成等量的爆炸發動次數。消耗 40 CP。",
+            "descriptionTemplate": "對全體敵人施加 {ash} {ashDur} 回合，並施加 {burn} {burnDur} 回合。若有查克拉刀，灰燼回合轉為爆炸次數。消耗 {chakraCost} CP.",
+            "templateTokens": [
+                {
+                    "key": "ash",
+                    "value": "灰燼覆蓋"
+                },
+                {
+                    "key": "ashDur",
+                    "value": "2"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "AshCover",
+                    "mode": "AsDebuff",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "BeforeDamage",
+                    "notes": "施加 灰燼覆蓋 (2 回合)。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "AsDOT",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "施加 燃燒 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHasItem",
+                        "statusId": "AshCover",
+                        "itemId": "item_5"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 0,
+                            "hasStatusChecksList": [
+                                "Burning",
+                                "Hellfire",
+                                "Amaterasu"
+                            ],
+                            "damagePerStatusIfHasList": [
+                                30,
+                                150,
+                                300
+                            ],
+                            "statusToReduceIfHas": [
+                                "Burning",
+                                "Hellfire",
+                                ""
+                            ],
+                            "statusReduceAmountIfHas": [
+                                1,
+                                1,
+                                0
+                            ],
+                            "applyToCaster": false,
+                            "timing": "BeforeDamage",
+                            "removeTargetStatusAfterComputed": "AshCover",
+                            "notes": "若施術者持有 item_5 且目標有 AshCover：讀取 R，移除 AshCover，觸發 R 次 Explosion；按狀態套用加成與回合減少（見規則）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 3,
+            "basePower": 0,
+            "chakraCost": 45,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_Once",
+            "hitCount": 1,
+            "displayShort": "對全體敵人施加【灰燼覆蓋】(3回合) 並施加【燃燒】(2回合)。若目標有燃燒，下一次爆炸+30並使燃燒回合-1。若有查克拉刀，灰燼回合轉為爆炸次數。",
+            "displayFull": "Lv3：對全體敵人施加【灰燼覆蓋】(3回合) 後施加【燃燒】(2回合)。若目標有【燃燒】，下一次的爆炸傷害 +30，並將燃燒回合數 -1。若自身有【查克拉刀】，將灰燼覆蓋的回合數清除並轉換成等量爆炸發動次數。消耗 45 CP。",
+            "descriptionTemplate": "對全體施加 {ash} {ashDur} 回合，並施加 {burn} {burnDur} 回合。若目標有 {burn}，下一次爆炸+30 並 {burn} 回合-1。若自身有查克拉刀，灰燼回合轉為爆炸次數。消耗 {chakraCost} CP.",
+            "templateTokens": [
+                {
+                    "key": "ash",
+                    "value": "灰燼覆蓋"
+                },
+                {
+                    "key": "ashDur",
+                    "value": "3"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "45"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "AshCover",
+                    "mode": "AsDebuff",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "BeforeDamage",
+                    "notes": "施加 灰燼覆蓋 (3 回合)。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "AsDOT",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "施加 燃燒 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHasItem",
+                        "statusId": "AshCover",
+                        "itemId": "item_5"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 0,
+                            "hasStatusChecksList": [
+                                "Burning"
+                            ],
+                            "damagePerStatusIfHasList": [
+                                30
+                            ],
+                            "statusToReduceIfHas": [
+                                "Burning"
+                            ],
+                            "statusReduceAmountIfHas": [
+                                1
+                            ],
+                            "applyToCaster": false,
+                            "timing": "BeforeDamage",
+                            "removeTargetStatusAfterComputed": "AshCover",
+                            "notes": "如有查克拉刀，runtime 讀 R 並觸發 R 次 Explosion。若目標有 Burning：本次（或下一次）爆炸 +30，並把燃燒回合 -1（請 runtime 在處理 explosion 時做減少）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 4,
+            "basePower": 0,
+            "chakraCost": 50,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_Once",
+            "hitCount": 1,
+            "displayShort": "對全體敵人施加【灰燼覆蓋】(4回合) 並施加【燃燒】(3回合)。若目標有燃燒/業火，爆炸有額外加成並消耗該狀態回合；若有查克拉刀，灰燼回合轉為爆炸次數。",
+            "displayFull": "Lv4：對全體敵人施加【灰燼覆蓋】(4回合) 後施加【燃燒】(3回合)。若目標有【燃燒】，下一次爆炸+30並燃燒回合-1；若目標有【業火】，下一次爆炸+150並業火回合-1。若自身擁有查克拉刀，將灰燼轉化為爆炸發動次數。消耗 50 CP。",
+            "descriptionTemplate": "對全體施加 {ash} {ashDur} 回合，並施加 {burn} {burnDur} 回合。若目標有 {burn}，下一次爆炸+30 並 {burn} 回合-1。若目標有 {inferno}，下一次爆炸+150 並 {inferno} 回合-1。若自身有查克拉刀，灰燼回合轉為爆炸次數。消耗 {chakraCost} CP.",
+            "templateTokens": [
+                {
+                    "key": "ash",
+                    "value": "灰燼覆蓋"
+                },
+                {
+                    "key": "ashDur",
+                    "value": "4"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "3"
+                },
+                {
+                    "key": "inferno",
+                    "value": "業火"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "50"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "AshCover",
+                    "mode": "AsDebuff",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "BeforeDamage",
+                    "notes": "施加 灰燼覆蓋 (4 回合)。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "AsDOT",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "施加 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHasItem",
+                        "statusId": "AshCover",
+                        "itemId": "item_5"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 0,
+                            "hasStatusChecksList": [
+                                "Burning",
+                                "Hellfire"
+                            ],
+                            "damagePerStatusIfHasList": [
+                                30,
+                                150
+                            ],
+                            "statusToReduceIfHas": [
+                                "Burning",
+                                "Hellfire"
+                            ],
+                            "statusReduceAmountIfHas": [
+                                1,
+                                1
+                            ],
+                            "applyToCaster": false,
+                            "timing": "BeforeDamage",
+                            "removeTargetStatusAfterComputed": "AshCover",
+                            "notes": "若有查克拉刀則把 AshCover 回合數轉為爆炸發動次數；若目標有 Burning 或 Hellfire，請在 explosion 處理時額外 +30 / +150 並 -1 該狀態回合。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 5,
+            "basePower": 0,
+            "chakraCost": 55,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_Once",
+            "hitCount": 1,
+            "displayShort": "對全體敵人施加【灰燼覆蓋】(4回合) 並施加【燃燒】(3回合)。若目標有燃燒/業火/天照，爆炸額外加成（並消耗回合數），若有查克拉刀則灰燼回合轉為爆炸次數。",
+            "displayFull": "Lv5：對全體敵人施加【灰燼覆蓋】(4回合) 後施加【燃燒】(3回合)。若目標有【燃燒】，下一次爆炸+30並燃燒回合-1；若有【業火】，下一次爆炸+150並業火回合-1；若有【天照】，下一次爆炸+300（不消耗天照回合）。若自身有查克拉刀，將灰燼回合數清除並轉換成爆炸發動次數。消耗 55 CP.",
+            "descriptionTemplate": "對全體施加 {ash} {ashDur} 回合，並施加 {burn} {burnDur} 回合。若目標有 {burn}/{inferno}/{amaterasu}，爆炸會有額外加成。若自身有查克拉刀，灰燼回合轉為爆炸次數。消耗 {chakraCost} CP.",
+            "templateTokens": [
+                {
+                    "key": "ash",
+                    "value": "灰燼覆蓋"
+                },
+                {
+                    "key": "ashDur",
+                    "value": "4"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "3"
+                },
+                {
+                    "key": "inferno",
+                    "value": "業火"
+                },
+                {
+                    "key": "amaterasu",
+                    "value": "天照"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "55"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "AshCover",
+                    "mode": "AsDebuff",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "BeforeDamage",
+                    "notes": "施加 灰燼覆蓋 (4 回合)。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "AsDOT",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "施加 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHasItem",
+                        "statusId": "AshCover",
+                        "itemId": "item_5"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 0,
+                            "hasStatusChecksList": [
+                                "Burning",
+                                "Hellfire",
+                                "Amaterasu"
+                            ],
+                            "damagePerStatusIfHasList": [
+                                30,
+                                150,
+                                300
+                            ],
+                            "statusToReduceIfHas": [
+                                "Burning",
+                                "Hellfire",
+                                ""
+                            ],
+                            "statusReduceAmountIfHas": [
+                                1,
+                                1,
+                                0
+                            ],
+                            "applyToCaster": false,
+                            "timing": "BeforeDamage",
+                            "removeTargetStatusAfterComputed": "AshCover",
+                            "notes": "Lv5：若施術者持有 item_5 且目標有 AshCover，將 AshCover 回合數轉為爆炸發動次數；若目標有 Burning/Hellfire/Amaterasu，請分別 +30 / +150 / +300（Amaterasu 不被消耗）。runtime 必須依序檢查並處理加成/回合減少。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

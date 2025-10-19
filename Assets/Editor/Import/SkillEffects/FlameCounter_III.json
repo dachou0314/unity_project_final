@@ -1,0 +1,17 @@
+﻿{
+    "effectId": "FlameCounter_III",
+    "skillName": "火焰反擊 III",
+    "description": "將所受傷害的 120% 轉換成基礎傷害反擊到敵方身上。",
+    "effectType": "Damage Formula Modifier",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "reflectMultiplier": 1.2,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "受到傷害後，取該次傷害的 120%（反擊係數 1.2）作為基礎傷害反擊回目標，並進入完整傷害計算流程（包含屬性、爆擊、減傷等）。",
+    "iconPath": ""
+}

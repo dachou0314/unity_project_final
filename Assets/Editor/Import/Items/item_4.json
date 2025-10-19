@@ -1,0 +1,25 @@
+﻿{
+    "itemId": "item_4",
+    "displayName": "爆鳴連鎖符",
+    "description": "當觸發【爆炸】時，該效果會對所有敵人造成【爆炸】影響（引發全體爆炸觸發）。",
+    "type": "Passive",
+    "iconPath": "Assets/Images/Items/chain_explosion_talisman.png",
+    "isStackable": false,
+    "maxStacks": 1,
+    "effects": [
+        {
+            "effectId": "on_explosion_trigger_explosion_all",
+            "effectType": "TriggerExplosionOnAllTargets",
+            "trigger": "Explosion",
+            "scope": "AllEnemies",
+            "activation": "Passive",
+            "stackable": false,
+            "notes": "當任何 Explosion 被觸發時，額外對所有敵人觸發一次 Explosion 行為（請在戰鬥邏輯中把此 trigger 視為對每個敵方目標單獨計算一次 Explosion 的無來源傷害與各類狀態觸發）。"
+        }
+    ],
+    "meta": {
+        "rarity": "Epic",
+        "author": "設計稿",
+        "version": 1
+    }
+}

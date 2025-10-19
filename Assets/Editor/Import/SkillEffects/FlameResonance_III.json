@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "FlameResonance_III",
+    "skillName": "烈焰共鳴 III",
+    "description": "回復 5 點血量，並恢復 15 點查克拉量。",
+    "effectType": "Buff",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 5,
+    "chakraRestore": 15,
+    "formulaHint": "恢復固定血量與查克拉，無需進入傷害計算處理。",
+    "iconPath": ""
+}

@@ -1,0 +1,18 @@
+﻿{
+    "effectId": "BladeSeal",
+    "skillName": "亂刃封擊",
+    "description": "使目標造成攻擊時有 10% 機率 MISS（命中率 -10%）。",
+    "effectType": "Debuff",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "命中率修正：hitChanceModifier = -0.10（在命中率判定階段套用）。",
+    "icon": null,
+    "notes": "此效果將在命中率判定階段被扣除 10%（可被其他命中率修正累加）。建議 runtime 在計算命中時讀取目標身上的所有 hitChanceModifier。 ",
+    "hitChanceModifier": -0.10
+}

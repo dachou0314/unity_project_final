@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0df06b88f706aef479f054d7b2c57d22, type: 3}
+  m_Name: SmallBurnBoost_I
+  m_EditorClassIdentifier: 
+  effectId: SmallBurnBoost_I
+  skillName: "\u5C11\u91CF\u591A\u71D2 I"
+  description: "\u6D88\u8017\u7684 CP \u8F03\u5C11\uFF0C\u5A01\u529B\u6703\u5C11\u8A31\u63D0\u5347\u3002\u984D\u5916\u50B7\u5BB3
+    = (\u539F\u59CBCP - \u5BE6\u969BCP) \xD7 1.1\uFF0C\u4E26\u52A0\u5165\u5230\u5FCD\u8853\u6700\u7D42\u50B7\u5BB3\u3002"
+  effectType: 4
+  effectClassification: 0
+  affectsDamageFormula: 1
+  damagePerTurn: 0
+  defenseModifier: 0
+  chakraChange: 0
+  damageMultiplier: 1
+  healthRestore: 0
+  chakraRestore: 0
+  formulaHint: "\u5FCD\u8853\u6700\u7D42\u50B7\u5BB3 += (originalCP - actualCP) *
+    1.1"
+  icon: {fileID: 0}

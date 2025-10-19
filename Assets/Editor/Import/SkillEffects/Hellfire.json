@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "Hellfire",
+    "skillName": "業火",
+    "description": "每回合造成 20 點傷害，並降低敵人 5 點防禦力。",
+    "effectType": "Damage Over Time",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 20,
+    "defenseModifier": -5,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此為無來源 DOT，每回合造成固定傷害，並降低目標防禦力（防禦值為固定減項）。",
+    "iconPath": ""
+}

@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "SmallBurnBoost_I",
+    "skillName": "少量多燒 I",
+    "description": "消耗的 CP 較少，威力會少許提升。額外傷害 = (原始CP - 實際CP) × 1.1，並加入到忍術最終傷害。",
+    "effectType": "Damage Formula Modifier",
+    "effectClassification": "Neutral",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "cpEfficiencyBonusFactor": 1.1,
+    "formulaHint": "忍術最終傷害 += (originalCP - actualCP) * 1.1",
+    "notes": "此效果將 (原始CP - 實際CP) 乘以係數後直接加到忍術最終傷害（不是乘算屬性倍率）。",
+    "icon": null
+}

@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "FlamePierce",
+    "skillName": "炎穿",
+    "description": "該次攻擊無視敵方 20% 防禦力（最終計算時防禦乘以 0.8）。",
+    "effectType": "Damage Formula Modifier",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": -0.2,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "套用於傷害公式：最終防禦力 × 0.8（等同於忽視 20% 防禦）。此欄位影響主攻擊傷害計算流程。",
+    "iconPath": ""
+}

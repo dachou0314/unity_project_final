@@ -1,0 +1,257 @@
+﻿{
+    "jutsuId": "fire_1",
+    "displayName": "火遁·豪火球術",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [
+        "巳",
+        "未",
+        "申",
+        "亥",
+        "午",
+        "寅"
+    ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "火系初始忍術。Lv1：造成中範圍火焰傷害（無額外效果）。Lv2+：對命中目標附加 Burning；Lv3~5 額外觸發 SmallBurnBoost_I/II/III。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 100,
+            "chakraCost": 25,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "造成中範圍火焰傷害。",
+            "displayFull": "Lv1：造成中範圍火焰傷害。忍術基礎傷害=100，消耗25CP。",
+            "descriptionTemplate": "對目標造成 {basePower} 火屬性傷害（範圍：{targetScope}），消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "100"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                }
+            ],
+            "effectBindings": [],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 130,
+            "chakraCost": 30,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "造成中範圍火焰傷害，命中後附加燃燒(1回合)。",
+            "displayFull": "Lv2：造成中範圍火焰傷害後對敵人施加【燃燒】(1回合)。忍術基礎傷害=130，消耗30CP。",
+            "descriptionTemplate": "對目標造成 {basePower} 火屬性傷害（範圍：{targetScope}），命中後附加【燃燒】{burnDuration} 回合，消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "130"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標附加 Burning（1 回合）；Burning 的細節由 SkillEffect asset 定義。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 3,
+            "basePower": 160,
+            "chakraCost": 35,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "造成中範圍火焰傷害，命中後附加燃燒(1回合)，本次傷害觸發少量多燒I。",
+            "displayFull": "Lv3：造成中範圍火焰傷害後對敵人施加【燃燒】(1回合)，本次傷害觸發【少量多燒I】。忍術基礎傷害=160，消耗35CP。",
+            "descriptionTemplate": "對目標造成 {basePower} 火屬性傷害（範圍：{targetScope}），命中後附加【燃燒】{burnDuration} 回合；本次傷害觸發【少量多燒I】，消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "160"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "smallBurnFormula",
+                    "value": "(原始CP - 實際CP) * 1.1"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "SmallBurnBoost_I",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "少量多燒 I：在 damage 計算階段以 (原始CP - 實際CP) * 1.1 加入最終傷害，需 runtime 配合公式實作。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 4,
+            "basePower": 190,
+            "chakraCost": 40,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "造成中範圍火焰傷害，命中後附加燃燒(2回合)，本次傷害觸發少量多燒II。",
+            "displayFull": "Lv4：造成中範圍火焰傷害後對敵人施加【燃燒】(2回合)，本次傷害觸發【少量多燒II】。忍術基礎傷害=190，消耗40CP。",
+            "descriptionTemplate": "對目標造成 {basePower} 火屬性傷害（範圍：{targetScope}），命中後附加【燃燒】{burnDuration} 回合；本次傷害觸發【少量多燒II】，消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "190"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "smallBurnFormula",
+                    "value": "(原始CP - 實際CP) * 1.3"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "SmallBurnBoost_II",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "少量多燒 II：在 damage 計算階段以 (原始CP - 實際CP) * 1.3 加入最終傷害，需 runtime 配合公式實作。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 5,
+            "basePower": 220,
+            "chakraCost": 45,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "造成大範圍火焰傷害，命中後附加燃燒(3回合)，本次傷害觸發少量多燒III。",
+            "displayFull": "Lv5：造成大範圍火焰傷害後對敵人施加【燃燒】(3回合)，本次傷害觸發【少量多燒III】。忍術基礎傷害=220，消耗45CP。",
+            "descriptionTemplate": "對目標造成 {basePower} 火屬性傷害（範圍：{targetScope}），命中後附加【燃燒】{burnDuration} 回合；本次傷害觸發【少量多燒III】，消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "220"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "45"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "smallBurnFormula",
+                    "value": "(原始CP - 實際CP) * 1.5"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "SmallBurnBoost_III",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "少量多燒 III：在 damage 計算階段以 (原始CP - 實際CP) * 1.5 加入最終傷害，需 runtime 配合公式實作。"
+                }
+            ],
+            "conditionalBindings": []
+        }
+    ]
+}

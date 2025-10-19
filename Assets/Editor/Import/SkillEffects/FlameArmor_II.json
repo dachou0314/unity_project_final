@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "FlameArmor_II",
+    "skillName": "炎甲護盾 II",
+    "description": "提升減傷率 25%，若是受到火屬性傷害，額外提升 15% 減傷率（可與其他忍術或忍具疊加）。",
+    "effectType": "Buff",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "減傷率 +25%；若受火屬性，額外再 +15% 減傷（與其他減傷可疊）。",
+    "iconPath": ""
+}

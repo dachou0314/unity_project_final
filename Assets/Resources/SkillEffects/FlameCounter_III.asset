@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0df06b88f706aef479f054d7b2c57d22, type: 3}
+  m_Name: FlameCounter_III
+  m_EditorClassIdentifier: 
+  effectId: FlameCounter_III
+  skillName: "\u706B\u7130\u53CD\u64CA III"
+  description: "\u5C07\u6240\u53D7\u50B7\u5BB3\u7684 120% \u8F49\u63DB\u6210\u57FA\u790E\u50B7\u5BB3\u53CD\u64CA\u5230\u6575\u65B9\u8EAB\u4E0A\u3002"
+  effectType: 4
+  effectClassification: 1
+  affectsDamageFormula: 1
+  damagePerTurn: 0
+  defenseModifier: 0
+  chakraChange: 0
+  damageMultiplier: 1
+  healthRestore: 0
+  chakraRestore: 0
+  formulaHint: "\u53D7\u5230\u50B7\u5BB3\u5F8C\uFF0C\u53D6\u8A72\u6B21\u50B7\u5BB3\u7684
+    120%\uFF08\u53CD\u64CA\u4FC2\u6578 1.2\uFF09\u4F5C\u70BA\u57FA\u790E\u50B7\u5BB3\u53CD\u64CA\u56DE\u76EE\u6A19\uFF0C\u4E26\u9032\u5165\u5B8C\u6574\u50B7\u5BB3\u8A08\u7B97\u6D41\u7A0B\uFF08\u5305\u542B\u5C6C\u6027\u3001\u7206\u64CA\u3001\u6E1B\u50B7\u7B49\uFF09\u3002"
+  icon: {fileID: 0}

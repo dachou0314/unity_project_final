@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cccdd271875ec64197aa41524a5ca57, type: 3}
+  m_Name: fire_4
+  m_EditorClassIdentifier: 
+  jutsuId: fire_4
+  baseIcon: {fileID: 21300000, guid: 6ce6b04d08fc2514a90dc948b67c45c7, type: 3}
+  icons:
+  - {fileID: 21300000, guid: f732021581a2c1644859f6c464bf316c, type: 3}
+  - {fileID: 21300000, guid: 03052399f405c3c4aa19979054055f18, type: 3}
+  - {fileID: 21300000, guid: caaea855a43e6e74b9a18d0a75e59538, type: 3}
+  - {fileID: 21300000, guid: 2391362754f15fe4380d8a6d136d44f9, type: 3}
+  - {fileID: 21300000, guid: 3799d7babd0c43a43905d822ca5d3a87, type: 3}

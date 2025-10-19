@@ -1,0 +1,379 @@
+﻿{
+    "jutsuId": "fire_6",
+    "displayName": "火遁·焚空襲",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [ "酉", "丑", "亥", "未", "申", "子" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "焚空襲：每次命中傷害為基礎的 60%（使用 extraDamageAdd = -0.4 表示），對敵人隨機造成多次火焰傷害並使其燃燒。低血量時可保證造成爆擊（等級門檻不同）。燃燒為攻擊後施加；爆擊為攻擊前生效。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 70,
+            "chakraCost": 20,
+            "targetScope": "Single",
+            "targetSelection": "Random",
+            "attackPattern": "MultiHit_Random",
+            "hitCount": 2,
+            "displayShort": "每次傷害為 60%，隨機對敵造成 2 次火焰傷害，命中後施加燃燒(1回合)。",
+            "displayFull": "Lv1：每次造成的傷害降至 60%，對敵人隨機造成 2 次火焰傷害後施加【燃燒】(1回合)。忍術基礎傷害=70（發射2次），消耗20CP。",
+            "descriptionTemplate": "對隨機目標造成 {hitCount} 次火屬性傷害，每次傷害為基礎的 {hitRatioPercent}%（由 extraDamageAdd 表示）；命中後附加【燃燒】{burnDuration} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "70"
+                },
+                {
+                    "key": "hitCount",
+                    "value": "2"
+                },
+                {
+                    "key": "hitRatioPercent",
+                    "value": "60"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "20"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "extraDamageAdd": -0.4,
+                    "timing": "BeforeDamage",
+                    "notes": "每次命中時將屬性倍率傷害調整 +(-0.4)，等同於乘以 0.6。此設定在傷害計算階段生效。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後對該命中目標施加 燃燒 (1 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 80,
+            "chakraCost": 25,
+            "targetScope": "Single",
+            "targetSelection": "Random",
+            "attackPattern": "MultiHit_Random",
+            "hitCount": 3,
+            "displayShort": "每次傷害為 60%，隨機對敵造成 3 次火焰傷害，命中後施加燃燒(2回合)。",
+            "displayFull": "Lv2：每次造成的傷害降至 60%，對敵人隨機造成 3 次火焰傷害後施加【燃燒】(2回合)。忍術基礎傷害=80（發射3次），消耗25CP。",
+            "descriptionTemplate": "對隨機目標造成 {hitCount} 次火屬性傷害，每次傷害為基礎的 {hitRatioPercent}%；命中後附加【燃燒】{burnDuration} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "80"
+                },
+                {
+                    "key": "hitCount",
+                    "value": "3"
+                },
+                {
+                    "key": "hitRatioPercent",
+                    "value": "60"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "extraDamageAdd": -0.4,
+                    "timing": "BeforeDamage",
+                    "notes": "每次命中時將屬性倍率傷害調整 +(-0.4)，在傷害計算階段生效。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後對該命中目標施加 燃燒 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 3,
+            "basePower": 90,
+            "chakraCost": 30,
+            "targetScope": "Single",
+            "targetSelection": "Random",
+            "attackPattern": "MultiHit_Random",
+            "hitCount": 3,
+            "displayShort": "每次傷害為 60%，隨機對敵造成 3 次火焰傷害，命中後施加燃燒(3回合)。若施術者血量<30%，必定爆擊。",
+            "displayFull": "Lv3：每次造成的傷害降至 60%，對敵人隨機造成 3 次火焰傷害後施加【燃燒】(3回合)。若施術者血量 < 30% 則必定觸發爆擊。忍術基礎傷害=90（發射3次），消耗30CP。",
+            "descriptionTemplate": "對隨機目標造成 {hitCount} 次火屬性傷害，每次為 {hitRatioPercent}%；命中後附加【燃燒】{burnDuration} 回合。若施術者血量低於 {hpThresholdPercent}%，本次施放保證爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "90"
+                },
+                {
+                    "key": "hitCount",
+                    "value": "3"
+                },
+                {
+                    "key": "hitRatioPercent",
+                    "value": "60"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "hpThresholdPercent",
+                    "value": "30"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "extraDamageAdd": -0.4,
+                    "timing": "BeforeDamage",
+                    "notes": "每次命中時傷害乘以0.6（extraDamageAdd = -0.4），在傷害計算階段生效。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後對該命中目標施加 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.30
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "CriticalHit",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "當施術者血量 < 30% 時，給予施術者必定爆擊（在攻擊計算前套用以影響本次多段傷害）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "basePower": 100,
+            "chakraCost": 35,
+            "targetScope": "Single",
+            "targetSelection": "Random",
+            "attackPattern": "MultiHit_Random",
+            "hitCount": 4,
+            "displayShort": "每次傷害為 60%，隨機對敵造成 4 次火焰傷害，命中後施加燃燒(4回合)。若施術者血量<40%，必定爆擊。",
+            "displayFull": "Lv4：每次造成的傷害降至 60%，對敵人隨機造成 4 次火焰傷害後施加【燃燒】(4回合)。若施術者血量 < 40% 則必定觸發爆擊。忍術基礎傷害=100（發射4次），消耗35CP。",
+            "descriptionTemplate": "對隨機目標造成 {hitCount} 次火屬性傷害，每次為 {hitRatioPercent}%；命中後附加【燃燒】{burnDuration} 回合。若施術者血量低於 {hpThresholdPercent}%，本次施放保證爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "100"
+                },
+                {
+                    "key": "hitCount",
+                    "value": "4"
+                },
+                {
+                    "key": "hitRatioPercent",
+                    "value": "60"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "4"
+                },
+                {
+                    "key": "hpThresholdPercent",
+                    "value": "40"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "extraDamageAdd": -0.4,
+                    "timing": "BeforeDamage",
+                    "notes": "每次命中時傷害乘以0.6（extraDamageAdd = -0.4），在傷害計算階段生效。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後對該命中目標施加 燃燒 (4 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.40
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "CriticalHit",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "當施術者血量 < 40% 時，給予施術者必定爆擊（在攻擊計算前套用以影響本次多段傷害）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "basePower": 110,
+            "chakraCost": 40,
+            "targetScope": "Single",
+            "targetSelection": "Random",
+            "attackPattern": "MultiHit_Random",
+            "hitCount": 5,
+            "displayShort": "每次傷害為 60%，隨機對敵造成 5 次火焰傷害，命中後施加燃燒(5回合)。若施術者血量<50%，必定爆擊。",
+            "displayFull": "Lv5：每次造成的傷害降至 60%，對敵人隨機造成 5 次火焰傷害後施加【燃燒】(5回合)。若施術者血量 < 50% 則必定觸發爆擊。忍術基礎傷害=110（發射5次），消耗40CP。",
+            "descriptionTemplate": "對隨機目標造成 {hitCount} 次火屬性傷害，每次為 {hitRatioPercent}%；命中後附加【燃燒】{burnDuration} 回合。若施術者血量低於 {hpThresholdPercent}%，本次施放保證爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "110"
+                },
+                {
+                    "key": "hitCount",
+                    "value": "5"
+                },
+                {
+                    "key": "hitRatioPercent",
+                    "value": "60"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "5"
+                },
+                {
+                    "key": "hpThresholdPercent",
+                    "value": "50"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "",
+                    "mode": "AsFormula",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "extraDamageAdd": -0.4,
+                    "timing": "BeforeDamage",
+                    "notes": "每次命中時傷害乘以0.6（extraDamageAdd = -0.4），在傷害計算階段生效。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 5,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後對該命中目標施加 燃燒 (5 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.50
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "CriticalHit",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "當施術者血量 < 50% 時，給予施術者必定爆擊（在攻擊計算前套用以影響本次多段傷害）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

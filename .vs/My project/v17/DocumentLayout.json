@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\assets\\scripts\\ui\\widgets\\draggablejutsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\widgets\\draggablejutsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\mark1\\desktop\\game_project_final\\my project\\assets\\scripts\\ui\\widgets\\jutsuiconhover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\widgets\\jutsuiconhover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\mark1\\desktop\\game_project_final\\my project\\assets\\scripts\\ui\\widgets\\jutsutooltipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\widgets\\jutsutooltipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\assets\\scripts\\ui\\widgets\\jutsuslotdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\widgets\\jutsuslotdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\mark1\\desktop\\game_project_final\\my project\\assets\\scripts\\system\\jutsudata\\jutsudataso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\jutsudata\\jutsudataso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\mark1\\desktop\\game_project_final\\my project\\assets\\scripts\\ui\\controls\\equippedslotmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\controls\\equippedslotmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\assets\\scripts\\ui\\controls\\equippedslothandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\controls\\equippedslothandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\assets\\scripts\\system\\character\\characterinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\character\\characterinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\assets\\scripts\\system\\character\\characterdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\character\\characterdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JutsuIconHover.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuIconHover.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Widgets\\JutsuIconHover.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuIconHover.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Widgets\\JutsuIconHover.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:27:59.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JutsuDataSO.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\JutsuData\\JutsuDataSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\JutsuData\\JutsuDataSO.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\JutsuData\\JutsuDataSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\JutsuData\\JutsuDataSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:12:18.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JutsuTooltipController.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuTooltipController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Widgets\\JutsuTooltipController.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuTooltipController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Widgets\\JutsuTooltipController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T07:02:21.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JutsuSlotDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuSlotDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Widgets\\JutsuSlotDisplay.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\JutsuSlotDisplay.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Widgets\\JutsuSlotDisplay.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T15:54:15.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DraggableJutsu.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\DraggableJutsu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Widgets\\DraggableJutsu.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Widgets\\DraggableJutsu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Widgets\\DraggableJutsu.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAkwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:21:34.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EquippedSlotManager.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Controls\\EquippedSlotManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Controls\\EquippedSlotManager.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Controls\\EquippedSlotManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Controls\\EquippedSlotManager.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAkwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:09:31.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EquippedSlotHandler.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Controls\\EquippedSlotHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Controls\\EquippedSlotHandler.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\UI\\Controls\\EquippedSlotHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\Controls\\EquippedSlotHandler.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAkwO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:03:23.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CharacterInstance.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\Character\\CharacterInstance.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\Character\\CharacterInstance.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\Character\\CharacterInstance.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\Character\\CharacterInstance.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAA5wNEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T16:17:12.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CharacterDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\Character\\CharacterDatabase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\Character\\CharacterDatabase.cs",
+              "ToolTip": "C:\\Users\\mark1\\Desktop\\game_project_final\\My project\\Assets\\Scripts\\System\\Character\\CharacterDatabase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\Character\\CharacterDatabase.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAAgwDgBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T16:21:31.634Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

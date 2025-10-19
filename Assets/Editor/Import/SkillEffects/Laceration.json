@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "Laceration",
+    "skillName": "裂傷",
+    "description": "每回合損失 1% 當前生命值；查克拉無法自然回復；受到任何種類傷害 +10%。",
+    "effectType": "Damage Over Time",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.10,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "每回合造成目標當前生命值 * 0.01 的真實傷害（DOT）；阻止目標的自然查克拉回復；目標受到的所有傷害乘以 1.10（+10%）。",
+    "iconPath": ""
+}

@@ -1,0 +1,287 @@
+﻿{
+    "jutsuId": "fire_9",
+    "displayName": "火遁·焦土焚襲",
+    "element": "Fire",
+    "category": "Offense",
+    "sealSequence": [ "申", "子", "丑", "寅", "卯", "辰", "巳", "午", "戌" ],
+    "sealTimeLimit": 20.0,
+    "designNotes": "對單體造成火焰傷害並在命中後附加焦灼與枯脈狀態（焦灼可使火屬性持續效果額外觸發或延長）。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 180,
+            "chakraCost": 25,
+            "targetScope": "Single",
+            "targetSelection": "Enemy",
+            "attackPattern": "SingleTarget",
+            "hitCount": 1,
+            "displayShort": "對單體造成火焰傷害，並施加【焦灼 I】(2 回合)。",
+            "displayFull": "Lv1：對單體造成火焰傷害後施加【焦灼 I】(2 回合)。消耗 25 CP。",
+            "descriptionTemplate": "對單體造成火焰傷害，並在命中後施加 {scorch} {scorchDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scorch",
+                    "value": "焦灼 I"
+                },
+                {
+                    "key": "scorchDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Scorching_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 焦灼 I (2 回合)，屬性為 Debuff（戰鬥流程處理額外觸發）。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 210,
+            "chakraCost": 30,
+            "targetScope": "Single",
+            "targetSelection": "Enemy",
+            "attackPattern": "SingleTarget",
+            "hitCount": 1,
+            "displayShort": "對單體造成火焰傷害，並施加【焦灼 I】(2 回合) 與【枯脈】(2 回合)。",
+            "displayFull": "Lv2：對單體造成火焰傷害後施加【焦灼 I】(2 回合) 和【枯脈】(2 回合)。消耗 30 CP。",
+            "descriptionTemplate": "對單體造成火焰傷害，並在命中後施加 {scorch} {scorchDur} 回合與 {wither} {witherDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scorch",
+                    "value": "焦灼 I"
+                },
+                {
+                    "key": "scorchDur",
+                    "value": "2"
+                },
+                {
+                    "key": "wither",
+                    "value": "枯脈"
+                },
+                {
+                    "key": "witherDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Scorching_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 焦灼 I (2 回合)。"
+                },
+                {
+                    "effect": "WitherVein",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 枯脈 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 3,
+            "basePower": 240,
+            "chakraCost": 35,
+            "targetScope": "Single",
+            "targetSelection": "Enemy",
+            "attackPattern": "SingleTarget",
+            "hitCount": 1,
+            "displayShort": "對單體造成火焰傷害，並施加【焦灼 I】(2 回合) 與【枯脈】(2 回合)。",
+            "displayFull": "Lv3：對單體造成火焰傷害後施加【焦灼 I】(2 回合) 和【枯脈】(2 回合)。消耗 35 CP。",
+            "descriptionTemplate": "對單體造成火焰傷害，並在命中後施加 {scorch} {scorchDur} 回合與 {wither} {witherDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scorch",
+                    "value": "焦灼 I"
+                },
+                {
+                    "key": "scorchDur",
+                    "value": "2"
+                },
+                {
+                    "key": "wither",
+                    "value": "枯脈"
+                },
+                {
+                    "key": "witherDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Scorching_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 焦灼 I (2 回合)。"
+                },
+                {
+                    "effect": "WitherVein",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 枯脈 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 4,
+            "basePower": 270,
+            "chakraCost": 40,
+            "targetScope": "Single",
+            "targetSelection": "Enemy",
+            "attackPattern": "SingleTarget",
+            "hitCount": 1,
+            "displayShort": "對單體造成火焰傷害，並施加【焦灼 I】(3 回合) 與【枯脈】(3 回合)。",
+            "displayFull": "Lv4：對單體造成火焰傷害後施加【焦灼 I】(3 回合) 和【枯脈】(3 回合)。消耗 40 CP。",
+            "descriptionTemplate": "對單體造成火焰傷害，並在命中後施加 {scorch} {scorchDur} 回合與 {wither} {witherDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scorch",
+                    "value": "焦灼 I"
+                },
+                {
+                    "key": "scorchDur",
+                    "value": "3"
+                },
+                {
+                    "key": "wither",
+                    "value": "枯脈"
+                },
+                {
+                    "key": "witherDur",
+                    "value": "3"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Scorching_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 焦灼 I (3 回合)。"
+                },
+                {
+                    "effect": "WitherVein",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 枯脈 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 5,
+            "basePower": 300,
+            "chakraCost": 45,
+            "targetScope": "Single",
+            "targetSelection": "Enemy",
+            "attackPattern": "SingleTarget",
+            "hitCount": 1,
+            "displayShort": "對單體造成火焰傷害，並施加【焦灼 II】(4 回合) 與【枯脈】(4 回合)。",
+            "displayFull": "Lv5：對單體造成火焰傷害後施加【焦灼 II】(4 回合) 和【枯脈】(4 回合)。消耗 45 CP。",
+            "descriptionTemplate": "對單體造成火焰傷害，並在命中後施加 {scorch} {scorchDur} 回合與 {wither} {witherDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scorch",
+                    "value": "焦灼 II"
+                },
+                {
+                    "key": "scorchDur",
+                    "value": "4"
+                },
+                {
+                    "key": "wither",
+                    "value": "枯脈"
+                },
+                {
+                    "key": "witherDur",
+                    "value": "4"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "45"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Scorching_II",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 焦灼 II (4 回合)。"
+                },
+                {
+                    "effect": "WitherVein",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 枯脈 (4 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        }
+    ]
+}

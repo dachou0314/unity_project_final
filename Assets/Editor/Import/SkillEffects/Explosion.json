@@ -1,0 +1,19 @@
+﻿{
+    "effectId": "Explosion",
+    "skillName": "爆炸",
+    "description": "對目標造成 100 點無來源傷害（此傷害不屬於施術者，通常視為環境/符陣引發）。",
+    "effectType": "Passive",
+    "effectClassification": "Neutral",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此為無來源單次傷害（flatDamage），通常由觸發條件（如起爆符）或其他技能呼叫執行。請在 runtime 中以無來源傷害流程處理（不受一般減傷、反擊來源等影響）。",
+    "icon": null,
+    "notes": "flatDamage 欄位 = 傷害值；isUnattributed=true 表示此傷害為無來源（unattributed/un-sourced）。",
+    "flatDamage": 100,
+    "isUnattributed": true
+}

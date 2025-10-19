@@ -1,0 +1,301 @@
+﻿{
+    "jutsuId": "fire_4",
+    "displayName": "火遁·焰舞陣",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [ "寅", "午", "卯", "戌" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "焰舞陣：對大範圍敵人造成火焰傷害並施加燃燒。若命中目標已處於燃燒，則對施術者觸發烈焰共鳴（對應等級 I/II/III，持續 1 回合，可疊加）。燃燒為攻擊後施加；烈焰共鳴為攻擊前生效（以影響傷害計算或觸發效果）。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 100,
+            "chakraCost": 25,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害，命中後施加燃燒(2回合)。",
+            "displayFull": "Lv1：對大範圍敵人造成火焰傷害後施加【燃燒】(2回合)。忍術基礎傷害=100，消耗25CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "100"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 120,
+            "chakraCost": 30,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害，命中後施加燃燒(3回合)。",
+            "displayFull": "Lv2：對大範圍敵人造成火焰傷害後施加【燃燒】(3回合)。忍術基礎傷害=120，消耗30CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "120"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 3,
+            "basePower": 140,
+            "chakraCost": 30,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害，命中後施加燃燒(3回合)。若目標已有燃燒，對自己施加烈焰共鳴I(1回合)。",
+            "displayFull": "Lv3：對大範圍敵人造成火焰傷害後施加【燃燒】(3回合)。若目標擁有【燃燒】狀態，則對自己施加【烈焰共鳴I】(1回合)，可疊加。忍術基礎傷害=140，消耗30CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若目標已有燃燒，則對施術者附加【烈焰共鳴I】{resDuration} 回合（可疊加）。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "140"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "resDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加或刷新 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameResonance_I",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若命中目標已有 燃燒，則對施術者施加 烈焰共鳴 I (1 回合)，此效果在攻擊前生效並可疊加。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "basePower": 160,
+            "chakraCost": 35,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害，命中後施加燃燒(4回合)。若目標已有燃燒，對自己施加烈焰共鳴II(1回合)。",
+            "displayFull": "Lv4：對大範圍敵人造成火焰傷害後施加【燃燒】(4回合)。若目標擁有【燃燒】狀態，則對自己施加【烈焰共鳴II】(1回合)，可疊加。忍術基礎傷害=160，消耗35CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若命中目標已有燃燒，則對施術者附加【烈焰共鳴II】{resDuration} 回合（可疊加）。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "160"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "4"
+                },
+                {
+                    "key": "resDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加或刷新 燃燒 (4 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameResonance_II",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若命中目標已有 燃燒，則對施術者施加 烈焰共鳴 II (1 回合)，此效果在攻擊前生效並可疊加。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "basePower": 200,
+            "chakraCost": 40,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害，命中後施加燃燒(5回合)。若目標已有燃燒，對自己施加烈焰共鳴III(1回合)。",
+            "displayFull": "Lv5：對大範圍敵人造成火焰傷害後施加【燃燒】(5回合)。若目標擁有【燃燒】狀態，則對自己施加【烈焰共鳴III】(1回合)，可疊加。忍術基礎傷害=200，消耗40CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若命中目標已有燃燒，則對施術者附加【烈焰共鳴III】{resDuration} 回合（可疊加）。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "200"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "5"
+                },
+                {
+                    "key": "resDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 5,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加或刷新 燃燒 (5 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameResonance_III",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若命中目標已有 燃燒，則對施術者施加 烈焰共鳴 III (1 回合)，此效果在攻擊前生效並可疊加。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

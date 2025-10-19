@@ -1,0 +1,18 @@
+﻿{
+    "effectId": "WitherVein",
+    "skillName": "枯脈",
+    "description": "立即扣除 10 點查克拉，並使所有技能的查克拉消耗增加 10 點（持續時間視技能或狀態而定）。",
+    "effectType": "Debuff",
+    "effectClassification": "Neutral",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "initialChakraLoss": 10,
+    "extraChakraCost": 10,
+    "duration": 0,
+    "formulaHint": "立即扣除 10 查克拉；在效果存在期間，每次使用技能額外消耗 10 點查克拉（若需即時扣除請同時處理 initialChakraLoss）。",
+    "notes": "枯脈為減益效果：應在套上時立刻扣除 initialChakraLoss，戰鬥消耗時計算時需把 extraChakraCost 加到技能消耗上。",
+    "icon": null
+}

@@ -1,0 +1,27 @@
+﻿{
+    "itemId": "item_1",
+    "displayName": "小南的筆記",
+    "description": "將所持道具的「爆炸」無來源傷害提升至 200%。",
+    "type": "Passive",
+    "iconPath": "Assets/Images/Items/note_xiaonan.png",
+    "isStackable": false,
+    "maxStacks": 1,
+    "effects": [
+        {
+            "effectId": "modify_explosion_damage_200",
+            "effectType": "ModifyDamage",
+            "targetSkill": "Explosion",
+            "activation": "OnEquip",
+            "mode": "Multiply",
+            "value": 2.0,
+            "scope": "Global",
+            "stackable": false,
+            "notes": "將所有技能 Explosion 造成的無來源傷害乘以此係數 (200% 表示 x2.0)。"
+        }
+    ],
+    "meta": {
+        "rarity": "Rare",
+        "author": "設計稿",
+        "version": 1
+    }
+}

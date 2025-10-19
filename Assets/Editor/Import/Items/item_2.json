@@ -1,0 +1,27 @@
+﻿{
+    "itemId": "item_2",
+    "displayName": "忍者軍火手冊",
+    "description": "使裝備者的「爆炸」造成額外基礎傷害 +50。",
+    "type": "Passive",
+    "iconPath": "Assets/Images/Items/manual_munitions.png",
+    "isStackable": false,
+    "maxStacks": 1,
+    "effects": [
+        {
+            "effectId": "add_explosion_flat_50",
+            "effectType": "AddFlatDamage",
+            "targetSkill": "Explosion",
+            "activation": "OnEquip",
+            "mode": "Add",
+            "amount": 50,
+            "scope": "Global",
+            "stackable": false,
+            "notes": "對 Explosion 類型造成的無來源傷害增加固定 50 點（裝備時生效）。"
+        }
+    ],
+    "meta": {
+        "rarity": "Uncommon",
+        "author": "設計稿",
+        "version": 1
+    }
+}

@@ -1,0 +1,17 @@
+﻿{
+    "effectId": "ExplosiveTag",
+    "skillName": "起爆符",
+    "description": "被特定忍術或效果標記的狀態；當被標記的目標遭遇指定觸發條件時（例如：受到特定攻擊或被某忍術命中）會引發【爆炸】。",
+    "effectType": "Debuff",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此為標記型狀態（trigger marker）。不直接造成傷害；runtime 或忍術的 conditional binding 應檢查此標記並在條件成立時呼叫 Explosion（或執行 computed 無來源傷害）。",
+    "icon": null,
+    "notes": "用於被動觸發（例如：若目標有 ExplosiveTag，某些忍術會觸發 Explosion）。建議 runtime 在處理觸發事件時檢查目標是否具有此 effect，並在觸發後依設計移除或保留該標記（由忍術/效果規則決定）。"
+}

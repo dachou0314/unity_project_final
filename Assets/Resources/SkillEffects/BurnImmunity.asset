@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0df06b88f706aef479f054d7b2c57d22, type: 3}
+  m_Name: BurnImmunity
+  m_EditorClassIdentifier: 
+  effectId: BurnImmunity
+  skillName: "\u6297\u71D2\u7D50\u754C"
+  description: "\u5C0D\u3010\u71C3\u71D2\u3011\u514D\u75AB\uFF0C\u4E26\u5728\u5957\u7528\u6642\u7ACB\u5373\u6E05\u9664\u7576\u524D\u7684\u3010\u71C3\u71D2\u3011\u72C0\u614B\u3002"
+  effectType: 0
+  effectClassification: 1
+  affectsDamageFormula: 0
+  damagePerTurn: 0
+  defenseModifier: 0
+  chakraChange: 0
+  damageMultiplier: 1
+  healthRestore: 0
+  chakraRestore: 0
+  formulaHint: "\u5957\u7528\u6642\u6703\u6E05\u9664\u73FE\u6709\u71C3\u71D2\uFF1B\u5728\u6301\u7E8C\u671F\u9593\u5167\u514D\u75AB\u71C3\u71D2\u76F8\u95DC\u7684\u89F8\u767C\u8207
+    DOT\uFF08\u7531 runtime \u6AA2\u67E5 immunities\uFF09\u3002"
+  icon: {fileID: 0}

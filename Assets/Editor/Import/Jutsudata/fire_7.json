@@ -1,0 +1,474 @@
+﻿{
+    "jutsuId": "fire_7",
+    "displayName": "火遁·紅蓮爆符陣",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [ "戌", "丑", "辰" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "紅蓮爆符陣：中/大範圍火焰攻擊，附加起爆符與燃燒。若目標已有起爆符則觸發爆炸並額外造成基於燃燒回合數的無來源傷害（依等級/是否有業火有所不同）。Lv5 觸發業火組合時會移除施術者的減益。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 120,
+            "chakraCost": 25,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對中範圍敵人造成火焰傷害後施加燃燒(2回合)，70% 機率附加起爆符(3回合)。",
+            "displayFull": "Lv1：對中範圍敵人造成火焰傷害後施加【燃燒】(2回合)，有 70% 機率施加【起爆符】(3回合)。忍術基礎傷害=120，消耗25CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合，並有 {tagChance}% 機率附加【起爆符】{tagDuration} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "120"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "tagChance",
+                    "value": "70"
+                },
+                {
+                    "key": "tagDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "ExplosiveTag",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 0.7,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "以 70% 機率附加 起爆符 (3 回合)，攻擊後施加。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (2 回合)，攻擊後施加。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 150,
+            "chakraCost": 30,
+            "targetScope": "Medium",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對中範圍敵人造成火焰傷害後施加燃燒(2回合)，80% 機率附加起爆符(3回合)。若目標已有起爆符，觸發爆炸並造成 燃燒回合×10 無來源傷害（攻擊前）。",
+            "displayFull": "Lv2：對中範圍敵人造成火焰傷害後施加【燃燒】(2回合)，有 80% 機率施加【起爆符】(3回合)。若目標已有【起爆符】，觸發【爆炸】一次，並造成目標【燃燒回合數 × 10】的無來源傷害。忍術基礎傷害=150，消耗30CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {tagChance}% 機率附加【起爆符】{tagDuration} 回合。若目標已有起爆符，則在攻擊前觸發爆炸並造成 燃燒回合 × {damagePerBurn} 無來源傷害。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "150"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "tagChance",
+                    "value": "80"
+                },
+                {
+                    "key": "tagDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "damagePerBurn",
+                    "value": "10"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Medium"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "ExplosiveTag",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 0.8,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "以 80% 機率附加 起爆符 (3 回合)，攻擊後施加。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (2 回合)，攻擊後施加。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "ExplosiveTag"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 起爆符，觸發 爆炸（攻擊前）。"
+                        },
+                        {
+                            "effect": "",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 10,
+                            "timing": "BeforeDamage",
+                            "notes": "造成無來源傷害 = 燃燒回合數 × 10（攻擊前觸發，isComputedDamage=true，請 runtime 處理為無來源傷害）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "basePower": 180,
+            "chakraCost": 35,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害後施加燃燒(3回合)，80% 機率附加起爆符(3回合)。若起爆符存在，觸發爆炸並造成 燃燒回合×15 無來源傷害（攻擊前）。",
+            "displayFull": "Lv3：對大範圍敵人造成火焰傷害後施加【燃燒】(3回合)，有 80% 機率施加【起爆符】(3回合)。若目標已有【起爆符】，觸發【爆炸】並造成目標【燃燒回合數 × 15】的無來源傷害。忍術基礎傷害=180，消耗35CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {tagChance}% 機率附加【起爆符】{tagDuration} 回合。若目標已有起爆符，則攻擊前觸發爆炸並造成 燃燒回合 × {damagePerBurn} 無來源傷害。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "180"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "tagChance",
+                    "value": "80"
+                },
+                {
+                    "key": "tagDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "damagePerBurn",
+                    "value": "15"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "ExplosiveTag",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 0.8,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "以 80% 機率附加 起爆符 (3 回合)，攻擊後施加。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (3 回合)，攻擊後施加。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "ExplosiveTag"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 起爆符，觸發 爆炸（攻擊前）。"
+                        },
+                        {
+                            "effect": "",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 15,
+                            "timing": "BeforeDamage",
+                            "notes": "造成無來源傷害 = 燃燒回合數 × 15（攻擊前觸發）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "basePower": 210,
+            "chakraCost": 40,
+            "targetScope": "Large",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對大範圍敵人造成火焰傷害後施加燃燒(4回合)，80% 機率附加起爆符(3回合)。若有起爆符，觸發爆炸並造成 燃燒回合×20；若同時有業火則造成 (燃燒回合+5)×20（攻擊前）。",
+            "displayFull": "Lv4：對大範圍敵人造成火焰傷害後施加【燃燒】(4回合)，有 80% 機率施加【起爆符】(3回合)。若目標已有【起爆符】，觸發【爆炸】一次，並造成目標【燃燒回合數 × 20】的無來源傷害；若目標同時擁有【業火】，則造成【(燃燒回合數+5) × 20】。忍術基礎傷害=210，消耗40CP。",
+            "descriptionTemplate": "對範圍內目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {tagChance}% 機率附加【起爆符】{tagDuration} 回合。若目標已有起爆符，則攻擊前觸發爆炸並造成：若無業火 → 燃燒回合 × {damagePerBurn}；若有業火 → (燃燒回合+{burningOffset}) × {damagePerBurn}. 消耗 {chakraCost} CP.",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "210"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "4"
+                },
+                {
+                    "key": "tagChance",
+                    "value": "80"
+                },
+                {
+                    "key": "tagDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "damagePerBurn",
+                    "value": "20"
+                },
+                {
+                    "key": "burningOffset",
+                    "value": "5"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "Large"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "ExplosiveTag",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 0.8,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "以 80% 機率附加 起爆符 (3 回合)，攻擊後施加。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (4 回合)，攻擊後施加。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "ExplosiveTag"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 起爆符，觸發 爆炸（攻擊前）。"
+                        },
+                        {
+                            "effect": "",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 20,
+                            "hasStatusUseAlternate": true,
+                            "hasStatusCheck": "業火",
+                            "damagePerBurnIfHasStatus": 20,
+                            "burningOffsetIfHasStatus": 5,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標無 業火 → 燃燒回合 × 20；若有 業火 → (燃燒回合+5) × 20（攻擊前計算、無來源傷害）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "basePower": 240,
+            "chakraCost": 45,
+            "targetScope": "All",
+            "targetSelection": "Auto",
+            "attackPattern": "AoE_PerTarget",
+            "hitCount": 1,
+            "displayShort": "對全體敵人造成火焰傷害後施加燃燒(5回合)與起爆符(5回合)。若已有起爆符觸發爆炸並造成 燃燒回合×20；若同時有業火則消除施術者減益並造成 (燃燒回合+10)×25（攻擊前）。",
+            "displayFull": "Lv5：對全體敵人造成火焰傷害後施加【燃燒】(5回合) 和【起爆符】(5回合)。若敵人已有【起爆符】，觸發【爆炸】並造成目標【燃燒回合數 × 20】的無來源傷害；若目標擁有【起爆符】和【業火】，觸發【爆炸】時消除施術者減益，並造成目標【(燃燒回合數+10) × 25】的無來源傷害。忍術基礎傷害=240，消耗45CP。",
+            "descriptionTemplate": "對全體目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合與【起爆符】{tagDuration} 回合。若目標已有起爆符，則攻擊前觸發爆炸並造成：若無業火 → 燃燒回合 × {damagePerBurn}；若有業火 → (燃燒回合+{burningOffsetIfHasStatus}) × {damagePerBurnIfHasStatus}，且在業火情況下會移除施術者的減益。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "240"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "45"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "5"
+                },
+                {
+                    "key": "tagDuration",
+                    "value": "5"
+                },
+                {
+                    "key": "damagePerBurn",
+                    "value": "20"
+                },
+                {
+                    "key": "damagePerBurnIfHasStatus",
+                    "value": "25"
+                },
+                {
+                    "key": "burningOffsetIfHasStatus",
+                    "value": "10"
+                },
+                {
+                    "key": "targetScope",
+                    "value": "All"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "ExplosiveTag",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 5,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對所有敵人附加 起爆符 (5 回合)，攻擊後施加。"
+                },
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 5,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "對命中目標施加 燃燒 (5 回合)，攻擊後施加。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "ExplosiveTag"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "Explosion",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 起爆符，觸發 爆炸（攻擊前）。"
+                        },
+                        {
+                            "effect": "",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": true,
+                            "damagePerBurn": 20,
+                            "hasStatusUseAlternate": true,
+                            "hasStatusCheck": "業火",
+                            "damagePerBurnIfHasStatus": 25,
+                            "burningOffsetIfHasStatus": 10,
+                            "timing": "BeforeDamage",
+                            "removeDebuffsFromCasterAfterComputed": true,
+                            "debuffsToRemoveFromCaster": [],
+                            "notes": "若目標無 業火 → 燃燒回合 × 20；若有 業火 → (燃燒回合+10) × 25；且在業火情況下移除施術者的減益（removeDebuffsFromCasterAfterComputed = true，清單空＝移除所有分類為 Debuff 的狀態）。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

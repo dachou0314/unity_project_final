@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18bb23f407ec0e540b250882ee8da967, type: 3}
+  m_Name: CT_fenming
+  m_EditorClassIdentifier: 
+  characterId: CT_fenming
+  displayName: "\u711A\u51A5"
+  portrait: {fileID: 0}
+  baseStats:
+    maxHp: 100
+    attack: 100
+    defense: 50
+    maxChakra: 100
+    chakraRegenPerTurn: 5
+  availableJutsuIds:
+  - fire_1
+  - fire_2
+  - fire_3
+  - fire_4
+  - fire_5
+  - fire_6
+  - fire_7
+  - fire_8
+  - fire_9
+  - fire_10
+  - fire_11
+  availableTalentIds: []
+  defaultEquipSlotCount: 3
+  designNotes: "\u706B\u5C6C\u6027\u8D77\u59CB\u89D2\u8272\u7BC4\u4F8B\uFF1A\u5167\u542B\u5E7E\u500B\u57FA\u790E\u706B\u7CFB\u5FCD\u8853\u8207\u521D\u59CB\u5929\u8CE6\u9EDE\u3002"

@@ -1,0 +1,259 @@
+﻿{
+    "jutsuId": "fire_2",
+    "displayName": "火遁·炎龍彈",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [ "未", "午", "巳", "辰", "子", "丑", "寅" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "炎龍彈：單體火遁術。Lv1 有機率爆擊；Lv2+ 每級逐步增加燃燒回合與爆擊率（依設計稿）。燃燒為攻擊後施加；爆擊為攻擊前機率性觸發。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 120,
+            "chakraCost": 25,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害，有10%機率觸發爆擊。",
+            "displayFull": "Lv1：造成單體火焰傷害，有 10% 機率觸發【爆擊】。忍術基礎傷害=120，消耗25CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害；有 {critChance}% 機率觸發爆擊（爆擊倍率視 SkillEffect 定義）。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "120"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                },
+                {
+                    "key": "critChance",
+                    "value": "10"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "CriticalHit",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 0.10,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "Lv1：單體攻擊，有 10% 機率爆擊（傷害倍率由 CriticalHit asset 定義，例如 130%）。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 160,
+            "chakraCost": 30,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害，命中後附加燃燒(1回合)，有15%機率爆擊。",
+            "displayFull": "Lv2：造成單體火焰傷害後對敵人施加【燃燒】(1回合)，有 15% 機率觸發【爆擊】。忍術基礎傷害=160，消耗30CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {critChance}% 機率觸發爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "160"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "critChance",
+                    "value": "15"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後附加 Burning (1 回合)。"
+                },
+                {
+                    "effect": "CriticalHit",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 0.15,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "Lv2 爆擊機率 15%。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 3,
+            "basePower": 200,
+            "chakraCost": 30,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害，命中後附加燃燒(1回合)，有20%機率爆擊。",
+            "displayFull": "Lv3：造成單體火焰傷害後對敵人施加【燃燒】(1回合)，有 20% 機率觸發【爆擊】。忍術基礎傷害=200，消耗30CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {critChance}% 機率觸發爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "200"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "critChance",
+                    "value": "20"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "CriticalHit",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 0.20,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "Lv3 爆擊機率 20%。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 4,
+            "basePower": 240,
+            "chakraCost": 35,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害，命中後附加燃燒(2回合)，有25%機率爆擊。",
+            "displayFull": "Lv4：造成單體火焰傷害後對敵人施加【燃燒】(2回合)，有 25% 機率觸發【爆擊】。忍術基礎傷害=240，消耗35CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {critChance}% 機率觸發爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "240"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "critChance",
+                    "value": "25"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "CriticalHit",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 0.25,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "Lv4 爆擊機率 25%。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 5,
+            "basePower": 280,
+            "chakraCost": 40,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害，命中後附加燃燒(3回合)，有30%機率爆擊。",
+            "displayFull": "Lv5：造成單體火焰傷害後對敵人施加【燃燒】(3回合)，有 30% 機率觸發【爆擊】。忍術基礎傷害=280，消耗40CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；有 {critChance}% 機率觸發爆擊。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "280"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "critChance",
+                    "value": "30"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage"
+                },
+                {
+                    "effect": "CriticalHit",
+                    "mode": "Auto",
+                    "overrideDuration": false,
+                    "duration": 0,
+                    "procChance": 0.30,
+                    "isComputedDamage": false,
+                    "timing": "BeforeDamage",
+                    "notes": "Lv5 爆擊機率 30%。"
+                }
+            ],
+            "conditionalBindings": []
+        }
+    ]
+}

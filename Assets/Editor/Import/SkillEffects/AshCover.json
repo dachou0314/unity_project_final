@@ -1,0 +1,24 @@
+﻿{
+    "effectId": "AshCover",
+    "skillName": "灰燼覆蓋",
+    "description": "攻擊命中率降低 15%，受到火屬性傷害提升 10%。當目標「受到火屬性傷害」或「施放火屬性忍術」時，立即引發【爆炸】，並將灰燼覆蓋回合數 -1。",
+    "effectType": "Debuff",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.10,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "命中率 -15%（請在 UI/計算上套用 hitChanceModifier）；對火屬性傷害額外乘算 x1.10（屬性倍率_技能加成_傷害 階段乘算）。當目標受到火屬性傷害或施放火屬性忍術時，觸發 Explosion，並將灰燼覆蓋的持續回合數減 1（或設為 -1 表示永久直到死亡）。",
+    "icon": null,
+    "notes": "此為 Debuff（顯示於減益列表）。若要讓觸發/減少回合數生效，請於 runtime 或匯入器實作 onTriggers 的監聽。若匯入器無法處理觸發請改由忍術的 conditionalBindings 來處理。",
+    "hitChanceModifier": -0.15,
+    "onTriggers": [
+        "OnReceiveFireDamage",
+        "OnCastFireJutsu"
+    ],
+    "triggerEffect": "Explosion",
+    "triggerEffect_notes": "觸發 Explosion（視覺/範圍/零來源傷害由 Explosion 與 computed binding 處理），並對此效果執行：duration = duration - 1（或若 duration 為 -1 則視為永久直到死亡，不做改動，依專案規則）。"
+}

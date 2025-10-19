@@ -1,0 +1,17 @@
+﻿{
+    "effectId": "Amaterasu",
+    "skillName": "天照",
+    "description": "每回合血量直接損耗 30 點，不受減傷影響，並降低敵人 10 點防禦力。此技能效果不會消失，直至擁有者死亡。",
+    "effectType": "DamageOverTime",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 30,
+    "defenseModifier": -10,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此為無來源 DOT（每回合直接扣血 30），無視敵方減傷，效果持續至持有者死亡。",
+    "icon": null,
+    "notes": "標準用法：匯入為 SkillEffectDataSO。要套用為永久效果，使用 binding 時請設定 duration=-1 或在 runtime 標示為 permanent。"
+}

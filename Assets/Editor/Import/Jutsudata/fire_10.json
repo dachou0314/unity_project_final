@@ -1,0 +1,582 @@
+﻿{
+    "jutsuId": "fire_10",
+    "displayName": "火遁·鳳仙花爪紅",
+    "element": "Fire",
+    "category": "Offense",
+    "sealSequence": [ "子", "寅", "戌", "丑", "卯", "寅" ],
+    "sealTimeLimit": 14.0,
+    "designNotes": "連擊型火屬忍術：多段命中並有機率對每次命中施加燃燒；在高血量時會對命中敵人施加亂刃封擊；若自身有燃燒，會取得抗燒/烈焰共鳴等保護或增益（部分為攻擊前生效）。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 80,
+            "chakraCost": 20,
+            "targetScope": "Medium",
+            "targetSelection": "EnemiesInArea",
+            "attackPattern": "MultiHitArea",
+            "hitCount": 2,
+            "displayShort": "對中範圍敵人造成 2 次 40% 傷害，每次命中有 30% 機率附加 燃燒(1回合)。若血量≥90%，命中後施加 亂刃封擊(1回合)。",
+            "displayFull": "Lv1：對中範圍的敵人造成 2 次 40% 的傷害，每次命中後有 30% 機率附加【燃燒】(1回合)。若自身血量90%以上，攻擊命中敵人後施加【亂刃封擊】(1回合)。消耗 20 CP。",
+            "descriptionTemplate": "對 {scope} 敵人造成 {hits} 次 {hitPct}% 傷害；每次命中有 {burnChance}% 機率附加 {burn} {burnDur} 回合。若血量≥{hpThreshold}%，命中後施加 {bladeSeal} {sealDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scope",
+                    "value": "中範圍"
+                },
+                {
+                    "key": "hits",
+                    "value": "2"
+                },
+                {
+                    "key": "hitPct",
+                    "value": "40"
+                },
+                {
+                    "key": "burnChance",
+                    "value": "30"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "1"
+                },
+                {
+                    "key": "hpThreshold",
+                    "value": "90"
+                },
+                {
+                    "key": "bladeSeal",
+                    "value": "亂刃封擊"
+                },
+                {
+                    "key": "sealDur",
+                    "value": "1"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "20"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 1,
+                    "procChance": 0.30,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後有 30% 機率給目標燃燒 (1 回合)。（per-hit）"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpAbove",
+                        "hpRatio": 0.90
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BladeSeal",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": false,
+                            "timing": "AfterDamage",
+                            "notes": "若施術者血量≥90%，命中後對被命中之敵人施加 亂刃封擊 (1 回合)。（per-hit）"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 2,
+            "basePower": 100,
+            "chakraCost": 25,
+            "targetScope": "Medium",
+            "targetSelection": "EnemiesInArea",
+            "attackPattern": "MultiHitArea",
+            "hitCount": 2,
+            "displayShort": "對中範圍敵人造成 2 次 40% 傷害，每次命中有 40% 機率附加 燃燒(1回合)。若血量≥80%，命中後施加 亂刃封擊(1回合)。",
+            "displayFull": "Lv2：對中範圍的敵人造成 2 次 40% 的傷害，每次命中後有 40% 機率附加【燃燒】(1回合)。若自身血量80%以上，攻擊命中敵人後施加【亂刃封擊】(1回合)。消耗 25 CP。",
+            "descriptionTemplate": "對 {scope} 敵人造成 {hits} 次 {hitPct}% 傷害；每次命中有 {burnChance}% 機率附加 {burn} {burnDur} 回合。若血量≥{hpThreshold}%，命中後施加 {bladeSeal} {sealDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scope",
+                    "value": "中範圍"
+                },
+                {
+                    "key": "hits",
+                    "value": "2"
+                },
+                {
+                    "key": "hitPct",
+                    "value": "40"
+                },
+                {
+                    "key": "burnChance",
+                    "value": "40"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "1"
+                },
+                {
+                    "key": "hpThreshold",
+                    "value": "80"
+                },
+                {
+                    "key": "bladeSeal",
+                    "value": "亂刃封擊"
+                },
+                {
+                    "key": "sealDur",
+                    "value": "1"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 1,
+                    "procChance": 0.40,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後有 40% 機率給目標燃燒 (1 回合)。（per-hit）"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpAbove",
+                        "hpRatio": 0.80
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BladeSeal",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": false,
+                            "timing": "AfterDamage",
+                            "notes": "若施術者血量≥80%，命中後對被命中之敵人施加 亂刃封擊 (1 回合)。（per-hit）"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 3,
+            "basePower": 120,
+            "chakraCost": 30,
+            "targetScope": "Medium",
+            "targetSelection": "EnemiesInArea",
+            "attackPattern": "MultiHitArea",
+            "hitCount": 3,
+            "displayShort": "對中範圍敵人造成 3 次 40% 傷害，每次命中有 40% 機率附加 燃燒(2回合)。若血量≥70%，命中後施加 亂刃封擊(1回合)。若自身擁有 燃燒，對自身施加 抗燒結界(1回合)。",
+            "displayFull": "Lv3：對中範圍的敵人造成 3 次 40% 的傷害，每次命中後有 40% 機率附加【燃燒】(2回合)。若自身血量70%以上，攻擊命中敵人後施加【亂刃封擊】(1回合)。若自身擁有【燃燒】，對自身施加【抗燒結界】(1回合)。消耗 30 CP。",
+            "descriptionTemplate": "對 {scope} 敵人造成 {hits} 次 {hitPct}% 傷害；每次命中有 {burnChance}% 機率附加 {burn} {burnDur} 回合。若血量≥{hpThreshold}%，命中後施加 {bladeSeal} {sealDur} 回合。若自身有 {burn}，施加 {immunity} {imDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scope",
+                    "value": "中範圍"
+                },
+                {
+                    "key": "hits",
+                    "value": "3"
+                },
+                {
+                    "key": "hitPct",
+                    "value": "40"
+                },
+                {
+                    "key": "burnChance",
+                    "value": "40"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "2"
+                },
+                {
+                    "key": "hpThreshold",
+                    "value": "70"
+                },
+                {
+                    "key": "bladeSeal",
+                    "value": "亂刃封擊"
+                },
+                {
+                    "key": "sealDur",
+                    "value": "1"
+                },
+                {
+                    "key": "immunity",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "imDur",
+                    "value": "1"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 0.40,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後有 40% 機率給目標燃燒 (2 回合)。（per-hit）"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpAbove",
+                        "hpRatio": 0.70
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BladeSeal",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": false,
+                            "timing": "AfterDamage",
+                            "notes": "若施術者血量≥70%，命中後對被命中之敵人施加 亂刃封擊 (1 回合)。（per-hit）"
+                        }
+                    ],
+                    "falseBindings": []
+                },
+                {
+                    "condition": {
+                        "conditionType": "CasterHasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BurnImmunity",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者身上有 燃燒，於攻擊前對自身施加 抗燒結界 (1 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 4,
+            "basePower": 140,
+            "chakraCost": 35,
+            "targetScope": "Large",
+            "targetSelection": "EnemiesInArea",
+            "attackPattern": "MultiHitArea",
+            "hitCount": 3,
+            "displayShort": "對大範圍敵人造成 3 次 40% 傷害，每次命中有 50% 機率附加 燃燒(2回合)。若血量≥60%，命中後施加 亂刃封擊(1回合)。若自身擁有 燃燒，對自身施加 抗燒結界(1回合) 與 烈焰共鳴I(2回合)。",
+            "displayFull": "Lv4：對大範圍的敵人造成 3 次 40% 的傷害，每次命中後有 50% 機率附加【燃燒】(2回合)。若自身血量60%以上，攻擊命中敵人後施加【亂刃封擊】(1回合)。若自身擁有【燃燒】，對自身施加【抗燒結界】(1回合) 和【烈焰共鳴I】(2回合)。消耗 35 CP。",
+            "descriptionTemplate": "對 {scope} 敵人造成 {hits} 次 {hitPct}% 傷害；每次命中有 {burnChance}% 機率附加 {burn} {burnDur} 回合。若血量≥{hpThreshold}%，命中後施加 {bladeSeal} {sealDur} 回合。若自身有 {burn}，施加 {immunity} {imDur} 及 {resonance} {resDur}。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scope",
+                    "value": "大範圍"
+                },
+                {
+                    "key": "hits",
+                    "value": "3"
+                },
+                {
+                    "key": "hitPct",
+                    "value": "40"
+                },
+                {
+                    "key": "burnChance",
+                    "value": "50"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "2"
+                },
+                {
+                    "key": "hpThreshold",
+                    "value": "60"
+                },
+                {
+                    "key": "bladeSeal",
+                    "value": "亂刃封擊"
+                },
+                {
+                    "key": "sealDur",
+                    "value": "1"
+                },
+                {
+                    "key": "immunity",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "imDur",
+                    "value": "1"
+                },
+                {
+                    "key": "resonance",
+                    "value": "烈焰共鳴 I"
+                },
+                {
+                    "key": "resDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 0.50,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後有 50% 機率給目標燃燒 (2 回合)。（per-hit）"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpAbove",
+                        "hpRatio": 0.60
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BladeSeal",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": false,
+                            "timing": "AfterDamage",
+                            "notes": "若施術者血量≥60%，命中後對被命中之敵人施加 亂刃封擊 (1 回合)。（per-hit）"
+                        }
+                    ],
+                    "falseBindings": []
+                },
+                {
+                    "condition": {
+                        "conditionType": "CasterHasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BurnImmunity",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者身上有 燃燒，於攻擊前對自身施加 抗燒結界 (1 回合)。"
+                        },
+                        {
+                            "effect": "FlameResonance_I",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 2,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者身上有 燃燒，於攻擊前對自身施加 烈焰共鳴 I (2 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+
+        {
+            "level": 5,
+            "basePower": 160,
+            "chakraCost": 40,
+            "targetScope": "Large",
+            "targetSelection": "EnemiesInArea",
+            "attackPattern": "MultiHitArea",
+            "hitCount": 4,
+            "displayShort": "對大範圍敵人造成 4 次 40% 傷害，每次命中有 60% 機率附加 燃燒(2回合)。若血量≥60%，命中後施加 亂刃封擊(2回合)。若自身擁有 燃燒，對自身施加 抗燒結界(1回合) 和 烈焰共鳴II(2回合)。",
+            "displayFull": "Lv5：對大範圍的敵人造成 4 次 40% 的傷害，每次命中後有 60% 機率附加【燃燒】(2回合)。若自身血量60%以上，攻擊命中敵人後施加【亂刃封擊】(2回合)。若自身擁有【燃燒】，對自身施加【抗燒結界】(1回合) 和【烈焰共鳴II】(2回合)。消耗 40 CP。",
+            "descriptionTemplate": "對 {scope} 敵人造成 {hits} 次 {hitPct}% 傷害；每次命中有 {burnChance}% 機率附加 {burn} {burnDur} 回合。若血量≥{hpThreshold}%，命中後施加 {bladeSeal} {sealDur} 回合。若自身有 {burn}，施加 {immunity} {imDur} 及 {resonance} {resDur}。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "scope",
+                    "value": "大範圍"
+                },
+                {
+                    "key": "hits",
+                    "value": "4"
+                },
+                {
+                    "key": "hitPct",
+                    "value": "40"
+                },
+                {
+                    "key": "burnChance",
+                    "value": "60"
+                },
+                {
+                    "key": "burn",
+                    "value": "燃燒"
+                },
+                {
+                    "key": "burnDur",
+                    "value": "2"
+                },
+                {
+                    "key": "hpThreshold",
+                    "value": "60"
+                },
+                {
+                    "key": "bladeSeal",
+                    "value": "亂刃封擊"
+                },
+                {
+                    "key": "sealDur",
+                    "value": "2"
+                },
+                {
+                    "key": "immunity",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "imDur",
+                    "value": "1"
+                },
+                {
+                    "key": "resonance",
+                    "value": "烈焰共鳴 II"
+                },
+                {
+                    "key": "resDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 0.60,
+                    "isComputedDamage": false,
+                    "applyToCaster": false,
+                    "timing": "AfterDamage",
+                    "notes": "每次命中後有 60% 機率給目標燃燒 (2 回合)。（per-hit）"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpAbove",
+                        "hpRatio": 0.60
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BladeSeal",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 2,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": false,
+                            "timing": "AfterDamage",
+                            "notes": "若施術者血量≥60%，命中後對被命中之敵人施加 亂刃封擊 (2 回合)。（per-hit）"
+                        }
+                    ],
+                    "falseBindings": []
+                },
+                {
+                    "condition": {
+                        "conditionType": "CasterHasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "BurnImmunity",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者身上有 燃燒，於攻擊前對自身施加 抗燒結界 (1 回合)。"
+                        },
+                        {
+                            "effect": "FlameResonance_II",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 2,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者身上有 燃燒，於攻擊前對自身施加 烈焰共鳴 II (2 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

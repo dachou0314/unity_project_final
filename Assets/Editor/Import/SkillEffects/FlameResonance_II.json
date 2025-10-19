@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "FlameResonance_II",
+    "skillName": "烈焰共鳴 II",
+    "description": "回復 4 點血量，並恢復 10 點查克拉量。",
+    "effectType": "Buff",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 4,
+    "chakraRestore": 10,
+    "formulaHint": "恢復固定血量與查克拉，無需進入傷害計算處理。",
+    "iconPath": ""
+}

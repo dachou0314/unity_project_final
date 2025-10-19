@@ -1,0 +1,17 @@
+﻿{
+    "effectId": "CriticalHit",
+    "skillName": "爆擊",
+    "description": "該次傷害倍率提升至 130%。",
+    "effectType": "DamageFormulaModifier",
+    "effectClassification": "Neutral",
+    "affectsDamageFormula": true,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.3,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "此效果會在屬性倍率_技能加成_傷害階段乘算（乘以 1.3）。通常只作用於一次傷害，請在套用該 effect 的 binding 或 runtime 中標記為單次使用（或在 binding 設定 duration=1 / procChance 來控制）。",
+    "icon": null,
+    "notes": "屬性：DamageFormulaModifier / 分類：Neutral。匯入後請在使用時確保此 effect 只影響欲計算的那次傷害（例如用 binding 設定 procChance、duration 或由 runtime 標記為 single-use）。"
+}

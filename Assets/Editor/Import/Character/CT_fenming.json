@@ -1,0 +1,93 @@
+﻿{
+    "characterId": "CT_fenming",
+    "displayName": "焚冥",
+    "portrait": "Assets/Images/Portraits/fenming.png",
+    "designNotes": "火屬性起始角色範例：內含幾個基礎火系忍術與初始天賦點。",
+    "baseStats": {
+        "maxHp": 100,
+        "attack": 100,
+        "defense": 50,
+        "maxChakra": 100,
+        "chakraRegenPerTurn": 5.0
+    },
+
+    "defaultEquipSlotCount": 3,
+
+    "availableJutsuIds": [
+        "fire_1",
+        "fire_2",
+        "fire_3",
+        "fire_4",
+        "fire_5",
+        "fire_6",
+        "fire_7",
+        "fire_8",
+        "fire_9",
+        "fire_10",
+        "fire_11"
+    ],
+
+    "availableTalentIds": [],
+
+
+    "startingItems": [
+        {
+            "itemId": "item_1",
+            "count": 3
+        },
+        {
+            "itemId": "item_5",
+            "count": 1
+        }
+    ],
+
+    "startingJutsu": [
+        {
+            "jutsuId": "fire_1",
+            "startLevel": 1
+        },
+        {
+            "jutsuId": "fire_2",
+            "startLevel": 1
+        }
+    ],
+
+    "startingTalents": [
+        {
+            "talentId": "talent_fire_boost_I",
+            "level": 1
+        }
+    ],
+
+    "defaultPassiveModifiers": [
+        {
+            "key": "FireDamagePercent",
+            "value": 0.0,
+            "source": "template_base"
+        },
+        {
+            "key": "BurnDurationBonus",
+            "value": 0,
+            "source": "template_base"
+        }
+    ],
+
+    "jutsuInventory": [
+        "fire_1",
+        "fire_2",
+        "fire_3",
+        "fire_4",
+        "fire_5",
+        "fire_6",
+        "fire_7",
+        "fire_8",
+        "fire_9",
+        "fire_10",
+        "fire_11"
+    ],
+
+    "meta": {
+        "version": 1,
+        "created": "2025-09-30T00:00:00Z"
+    }
+}

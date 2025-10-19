@@ -1,0 +1,462 @@
+﻿{
+    "jutsuId": "fire_8",
+    "displayName": "火遁·炎甲護身",
+    "element": "Fire",
+    "category": "Support",
+    "sealSequence": [ "寅", "丑", "辰", "未", "子" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "自我型防護術：施加炎甲護盾與抗燒結界，並在血量低時或首發時額外獲得火焰反擊或查克拉減免。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 0,
+            "chakraCost": 15,
+            "targetScope": "Self",
+            "targetSelection": "Self",
+            "attackPattern": "SelfApply",
+            "hitCount": 0,
+            "displayShort": "對自身施加炎甲護盾 I (2 回合) 與抗燒結界 (2 回合)。",
+            "displayFull": "Lv1：對自身施加【炎甲護盾 I】(2 回合) 和【抗燒結界】(2 回合)。忍術消耗 15 CP。",
+            "descriptionTemplate": "對自身施加 {shield} {shieldDur} 回合與 {field} {fieldDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "shield",
+                    "value": "炎甲護盾 I"
+                },
+                {
+                    "key": "shieldDur",
+                    "value": "2"
+                },
+                {
+                    "key": "field",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "fieldDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "15"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "FlameArmor_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 炎甲護盾 I (2 回合)。"
+                },
+                {
+                    "effect": "BurnImmunity",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 抗燒結界 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 0,
+            "chakraCost": 20,
+            "targetScope": "Self",
+            "targetSelection": "Self",
+            "attackPattern": "SelfApply",
+            "hitCount": 0,
+            "displayShort": "對自身施加 炎甲護盾 I (2 回合) 與 抗燒結界 (2 回合)。若血量 < 30%，施加 火焰反擊 I (2 回合)。",
+            "displayFull": "Lv2：對自身施加【炎甲護盾 I】(2 回合) 和【抗燒結界】(2 回合)。若自身血量低於 30%，對自身施加【火焰反擊 I】(2 回合)。消耗 20 CP。",
+            "descriptionTemplate": "對自身施加 {shield} {shieldDur} 回合與 {field} {fieldDur} 回合。若血量低於 {hpThresh}% 則施加 {counter} {counterDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "shield",
+                    "value": "炎甲護盾 I"
+                },
+                {
+                    "key": "shieldDur",
+                    "value": "2"
+                },
+                {
+                    "key": "field",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "fieldDur",
+                    "value": "2"
+                },
+                {
+                    "key": "hpThresh",
+                    "value": "30"
+                },
+                {
+                    "key": "counter",
+                    "value": "火焰反擊 I"
+                },
+                {
+                    "key": "counterDur",
+                    "value": "2"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "20"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "FlameArmor_I",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 炎甲護盾 I (2 回合)。"
+                },
+                {
+                    "effect": "BurnImmunity",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 抗燒結界 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.30
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameCounter_I",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 2,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者血量 < 30%，則在攻擊前給予施術者 火焰反擊 I (2 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "basePower": 0,
+            "chakraCost": 25,
+            "targetScope": "Self",
+            "targetSelection": "Self",
+            "attackPattern": "SelfApply",
+            "hitCount": 0,
+            "displayShort": "對自身施加 炎甲護盾 II (4 回合) 與 抗燒結界 (4 回合)。若血量 < 40%，施加 火焰反擊 II (4 回合)。首次發動查克拉減少 10。",
+            "displayFull": "Lv3：對自身施加【炎甲護盾 II】(4 回合) 和【抗燒結界】(4 回合)。若自身血量低於 40%，對自身施加【火焰反擊 II】(4 回合)。首次發動本忍術時，查克拉消耗量減少 10 CP。消耗 25 CP。",
+            "descriptionTemplate": "對自身施加 {shield} {shieldDur} 回合與 {field} {fieldDur} 回合。若血量低於 {hpThresh}% 則施加 {counter} {counterDur} 回合。首次發動時查克拉減少 {firstReduce} CP。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "shield",
+                    "value": "炎甲護盾 II"
+                },
+                {
+                    "key": "shieldDur",
+                    "value": "4"
+                },
+                {
+                    "key": "field",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "fieldDur",
+                    "value": "4"
+                },
+                {
+                    "key": "hpThresh",
+                    "value": "40"
+                },
+                {
+                    "key": "counter",
+                    "value": "火焰反擊 II"
+                },
+                {
+                    "key": "counterDur",
+                    "value": "4"
+                },
+                {
+                    "key": "firstReduce",
+                    "value": "10"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                }
+            ],
+            "firstUseHasOverride": true,
+            "firstUseChakraCostOverride": 15,
+            "firstUseIsFree": false,
+            "firstCastChakraCostReduction": 10,
+            "effectBindings": [
+                {
+                    "effect": "FlameArmor_II",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 炎甲護盾 II (4 回合)。"
+                },
+                {
+                    "effect": "BurnImmunity",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 抗燒結界 (4 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.40
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameCounter_II",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 4,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者血量 < 40%，則在攻擊前給予施術者 火焰反擊 II (4 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "basePower": 0,
+            "chakraCost": 30,
+            "targetScope": "Self",
+            "targetSelection": "Self",
+            "attackPattern": "SelfApply",
+            "hitCount": 0,
+            "displayShort": "對自身施加 炎甲護盾 II (4 回合) 與 抗燒結界 (4 回合)。若血量 < 50%，施加 火焰反擊 II (4 回合)。首次發動查克拉減少 20。",
+            "displayFull": "Lv4：對自身施加【炎甲護盾 II】(4 回合) 和【抗燒結界】(4 回合)。若自身血量低於 50%，對自身施加【火焰反擊 II】(4 回合)。首次發動本忍術時，查克拉消耗量減少 20 CP。消耗 30 CP。",
+            "descriptionTemplate": "對自身施加 {shield} {shieldDur} 回合與 {field} {fieldDur} 回合。若血量低於 {hpThresh}% 則施加 {counter} {counterDur} 回合。首次發動時查克拉減少 {firstReduce} CP。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "shield",
+                    "value": "炎甲護盾 II"
+                },
+                {
+                    "key": "shieldDur",
+                    "value": "4"
+                },
+                {
+                    "key": "field",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "fieldDur",
+                    "value": "4"
+                },
+                {
+                    "key": "hpThresh",
+                    "value": "50"
+                },
+                {
+                    "key": "counter",
+                    "value": "火焰反擊 II"
+                },
+                {
+                    "key": "counterDur",
+                    "value": "4"
+                },
+                {
+                    "key": "firstReduce",
+                    "value": "20"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                }
+            ],
+            "firstUseHasOverride": true,
+            "firstUseChakraCostOverride": 10,
+            "firstUseIsFree": false,
+            "firstCastChakraCostReduction": 20,
+            "effectBindings": [
+                {
+                    "effect": "FlameArmor_II",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 炎甲護盾 II (4 回合)。"
+                },
+                {
+                    "effect": "BurnImmunity",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 4,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 抗燒結界 (4 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.50
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameCounter_II",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 4,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者血量 < 50%，則在攻擊前給予施術者 火焰反擊 II (4 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "basePower": 0,
+            "chakraCost": 35,
+            "targetScope": "Self",
+            "targetSelection": "Self",
+            "attackPattern": "SelfApply",
+            "hitCount": 0,
+            "displayShort": "對自身施加 炎甲護盾 III (6 回合) 與 抗燒結界 (6 回合)。若血量 < 70%，施加 火焰反擊 III (6 回合)。首次發動：不消耗查克拉。",
+            "displayFull": "Lv5：對自身施加【炎甲護盾 III】(6 回合) 和【抗燒結界】(6 回合)。若自身血量低於 70%，對自身施加【火焰反擊 III】(6 回合)。首次發動本忍術時不消耗查克拉。消耗 35 CP。",
+            "descriptionTemplate": "對自身施加 {shield} {shieldDur} 回合與 {field} {fieldDur} 回合。若血量低於 {hpThresh}% 則施加 {counter} {counterDur} 回合。首次發動時不消耗查克拉。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "shield",
+                    "value": "炎甲護盾 III"
+                },
+                {
+                    "key": "shieldDur",
+                    "value": "6"
+                },
+                {
+                    "key": "field",
+                    "value": "抗燒結界"
+                },
+                {
+                    "key": "fieldDur",
+                    "value": "6"
+                },
+                {
+                    "key": "hpThresh",
+                    "value": "70"
+                },
+                {
+                    "key": "counter",
+                    "value": "火焰反擊 III"
+                },
+                {
+                    "key": "counterDur",
+                    "value": "6"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                }
+            ],
+            "firstUseHasOverride": true,
+            "firstUseChakraCostOverride": 0,
+            "firstUseIsFree": true,
+            "firstCastNoChakra": true,
+            "effectBindings": [
+                {
+                    "effect": "FlameArmor_III",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 6,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 炎甲護盾 III (6 回合)。"
+                },
+                {
+                    "effect": "BurnImmunity",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 6,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "applyToCaster": true,
+                    "timing": "AfterDamage",
+                    "notes": "對施術者施加 抗燒結界 (6 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "CasterHpBelow",
+                        "statusId": "",
+                        "hpRatio": 0.70
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "FlameCounter_III",
+                            "mode": "Auto",
+                            "overrideDuration": true,
+                            "duration": 6,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若施術者血量 < 70%，則在攻擊前給予施術者 火焰反擊 III (6 回合)。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

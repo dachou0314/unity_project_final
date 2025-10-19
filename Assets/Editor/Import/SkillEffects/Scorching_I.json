@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "Scorching_I",
+    "skillName": "焦灼 I",
+    "description": "擁有火屬性持續性狀態（如 燃燒、業火、天照）時，其該狀態的效果額外觸發 1 次。",
+    "effectType": "Debuff",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "當目標或施術者擁有任一火屬性持續性狀態（例：燃燒、業火、天照），該狀態在觸發時額外執行一次（額外觸發 1 次）。此行為為戰鬥流程判定（資料註記），不直接改變 DOT 的單位數值。",
+    "notes": "用途：讓火屬性 DOT 或持續性效果額外生效。實際觸發次數與延伸回合由戰鬥流程處理。"
+}

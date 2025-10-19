@@ -1,0 +1,16 @@
+﻿{
+    "effectId": "Scorching_II",
+    "skillName": "焦灼 II",
+    "description": "擁有火屬性持續性狀態（如 燃燒、業火、天照）時，其該狀態的效果額外觸發 1 次，並延長該狀態 1 回合。",
+    "effectType": "Debuff",
+    "effectClassification": "Debuff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "當目標或施術者擁有任一火屬性持續性狀態（例：燃燒、業火、天照），該狀態在觸發時額外執行一次，且額外延長該狀態 1 回合（延長 1 回合）。此延長與額外觸發皆由戰鬥流程判定並執行。",
+    "notes": "用途：讓火屬性持續性效果觸發次數增加並延長。戰鬥系統需在處理 DOT/持續效果時，檢查此效果並執行「額外觸發」與「延長回合」行為。"
+}

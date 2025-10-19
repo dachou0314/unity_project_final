@@ -1,0 +1,306 @@
+﻿{
+    "jutsuId": "fire_5",
+    "displayName": "火遁·熾焰槍",
+    "element": "Fire",
+    "category": "Attack",
+    "sealSequence": [ "丑", "辰", "午", "子", "亥" ],
+    "sealTimeLimit": 15.0,
+    "designNotes": "熾焰槍：對單體造成火焰傷害。若目標處於燃燒，則額外造成屬性倍率_技能加成_傷害的百分比（乘算），並依等級可能再次施加燃燒或觸發炎穿。燃燒為攻擊後施加；炎穿為攻擊前施加；條件式額外傷害設為在傷害計算階段生效（BeforeDamage）。",
+    "levels": [
+        {
+            "level": 1,
+            "basePower": 120,
+            "chakraCost": 20,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害。",
+            "displayFull": "Lv1：造成單體火焰傷害。忍術基礎傷害=120，消耗20CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "120"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "20"
+                }
+            ],
+            "effectBindings": [],
+            "conditionalBindings": []
+        },
+        {
+            "level": 2,
+            "basePower": 150,
+            "chakraCost": 25,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害。若目標有燃燒，額外造成5%傷害。",
+            "displayFull": "Lv2：造成單體火焰傷害；若目標擁有【燃燒】，則額外造成 5%（屬性倍率_技能加成_ 的乘算）。忍術基礎傷害=150，消耗25CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害；若目標擁有燃燒，則本次傷害 x {extraPercent}%。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "150"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "25"
+                },
+                {
+                    "key": "extraPercent",
+                    "value": "5"
+                }
+            ],
+            "effectBindings": [],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "extraDamageMultiplier": 1.05,
+                            "timing": "BeforeDamage",
+                            "notes": "目標若有 燃燒，則屬性倍率_技能加成_傷害 x1.05（+5%），在傷害計算階段生效。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 3,
+            "basePower": 180,
+            "chakraCost": 30,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害後施加燃燒(1回合)。若目標有燃燒，額外造成10%傷害。",
+            "displayFull": "Lv3：造成單體火焰傷害後施加【燃燒】(1回合)。若目標擁有【燃燒】，則額外造成 10%（屬性倍率_技能加成_ 的乘算）。忍術基礎傷害=180，消耗30CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若目標已有 燃燒，則本次傷害 x {extraPercent}%。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "180"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "30"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "1"
+                },
+                {
+                    "key": "extraPercent",
+                    "value": "10"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 1,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 燃燒 (1 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "extraDamageMultiplier": 1.10,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 燃燒，則屬性倍率_技能加成_傷害 x1.10（+10%），在傷害計算階段生效。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "basePower": 220,
+            "chakraCost": 35,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害後施加燃燒(2回合)。若目標有燃燒，額外造成15%傷害，並對自己施加炎穿(1回合)。",
+            "displayFull": "Lv4：造成單體火焰傷害後施加【燃燒】(2回合)。若目標擁有【燃燒】，則額外造成 15%（屬性倍率_技能加成_ 的乘算），並對自己施加【炎穿】(1回合)。忍術基礎傷害=220，消耗35CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若目標已有 燃燒，則本次傷害 x {extraPercent}%，並對施術者施加【炎穿】{pierceDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "220"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "35"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "2"
+                },
+                {
+                    "key": "extraPercent",
+                    "value": "15"
+                },
+                {
+                    "key": "pierceDur",
+                    "value": "1"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 2,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 燃燒 (2 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "extraDamageMultiplier": 1.15,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 燃燒，則屬性倍率_技能加成_傷害 x1.15（+15%），在傷害計算階段生效。"
+                        },
+                        {
+                            "effect": "FlamePierce",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 1,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 燃燒，則對施術者施加 炎穿 (1 回合)，在攻擊前生效。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "basePower": 260,
+            "chakraCost": 40,
+            "targetScope": "Single",
+            "targetSelection": "Auto",
+            "attackPattern": "SingleHit",
+            "hitCount": 1,
+            "displayShort": "造成單體火焰傷害後施加燃燒(3回合)。若目標有燃燒，額外造成20%傷害，並對自己施加炎穿(3回合)。",
+            "displayFull": "Lv5：造成單體火焰傷害後施加【燃燒】(3回合)。若目標擁有【燃燒】，則額外造成 20%（屬性倍率_技能加成_ 的乘算），並對自己施加【炎穿】(3回合)。忍術基礎傷害=260，消耗40CP。",
+            "descriptionTemplate": "對單一目標造成 {basePower} 火屬性傷害，命中後附加【燃燒】{burnDuration} 回合；若目標已有 燃燒，則本次傷害 x {extraPercent}%，並對施術者施加【炎穿】{pierceDur} 回合。消耗 {chakraCost} CP。",
+            "templateTokens": [
+                {
+                    "key": "basePower",
+                    "value": "260"
+                },
+                {
+                    "key": "chakraCost",
+                    "value": "40"
+                },
+                {
+                    "key": "burnDuration",
+                    "value": "3"
+                },
+                {
+                    "key": "extraPercent",
+                    "value": "20"
+                },
+                {
+                    "key": "pierceDur",
+                    "value": "3"
+                }
+            ],
+            "effectBindings": [
+                {
+                    "effect": "Burning",
+                    "mode": "Auto",
+                    "overrideDuration": true,
+                    "duration": 3,
+                    "procChance": 1.0,
+                    "isComputedDamage": false,
+                    "timing": "AfterDamage",
+                    "notes": "命中後施加 燃燒 (3 回合)。"
+                }
+            ],
+            "conditionalBindings": [
+                {
+                    "condition": {
+                        "conditionType": "HasStatus",
+                        "statusId": "Burning"
+                    },
+                    "trueBindings": [
+                        {
+                            "effect": "",
+                            "mode": "AsFormula",
+                            "overrideDuration": false,
+                            "duration": 0,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "extraDamageMultiplier": 1.20,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 燃燒，則屬性倍率_技能加成_傷害 x1.20（+20%），在傷害計算階段生效。"
+                        },
+                        {
+                            "effect": "FlamePierce",
+                            "mode": "Auto",
+                            "overrideDuration": false,
+                            "duration": 3,
+                            "procChance": 1.0,
+                            "isComputedDamage": false,
+                            "applyToCaster": true,
+                            "timing": "BeforeDamage",
+                            "notes": "若目標已有 燃燒，則對施術者施加 炎穿 (3 回合)，在攻擊前生效。"
+                        }
+                    ],
+                    "falseBindings": []
+                }
+            ]
+        }
+    ]
+}

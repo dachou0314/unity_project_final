@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0df06b88f706aef479f054d7b2c57d22, type: 3}
+  m_Name: Amaterasu
+  m_EditorClassIdentifier: 
+  effectId: Amaterasu
+  skillName: "\u5929\u7167"
+  description: "\u6BCF\u56DE\u5408\u8840\u91CF\u76F4\u63A5\u640D\u8017 30 \u9EDE\uFF0C\u4E0D\u53D7\u6E1B\u50B7\u5F71\u97FF\uFF0C\u4E26\u964D\u4F4E\u6575\u4EBA
+    10 \u9EDE\u9632\u79A6\u529B\u3002\u6B64\u6280\u80FD\u6548\u679C\u4E0D\u6703\u6D88\u5931\uFF0C\u76F4\u81F3\u64C1\u6709\u8005\u6B7B\u4EA1\u3002"
+  effectType: 2
+  effectClassification: 2
+  affectsDamageFormula: 0
+  damagePerTurn: 30
+  defenseModifier: -10
+  chakraChange: 0
+  damageMultiplier: 1
+  healthRestore: 0
+  chakraRestore: 0
+  formulaHint: "\u6B64\u70BA\u7121\u4F86\u6E90 DOT\uFF08\u6BCF\u56DE\u5408\u76F4\u63A5\u6263\u8840
+    30\uFF09\uFF0C\u7121\u8996\u6575\u65B9\u6E1B\u50B7\uFF0C\u6548\u679C\u6301\u7E8C\u81F3\u6301\u6709\u8005\u6B7B\u4EA1\u3002"
+  icon: {fileID: 0}

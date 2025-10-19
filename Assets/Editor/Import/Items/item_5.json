@@ -1,0 +1,28 @@
+﻿{
+    "itemId": "item_5",
+    "displayName": "查克拉刀",
+    "description": "體術攻擊命中時，有 30% 機率對敵人施加【裂傷】（持續 3 回合）。",
+    "type": "Passive",
+    "iconPath": "Assets/Images/Items/chakra_knife.png",
+    "isStackable": false,
+    "maxStacks": 1,
+    "effects": [
+        {
+            "effectId": "on_physical_hit_apply_laceration_30pct",
+            "effectType": "ApplyStatusOnHitChance",
+            "trigger": "PhysicalHit",
+            "chance": 0.30,
+            "statusId": "laceration",
+            "duration": 3,
+            "scope": "Target",
+            "activation": "Passive",
+            "stackable": false,
+            "notes": "當裝備者的體術（Physical）攻擊命中時，以 30% 機率對命中的敵人施加狀態「裂傷」，持續 3 回合。請確認專案中對應狀態 id 為 'laceration'。"
+        }
+    ],
+    "meta": {
+        "rarity": "Uncommon",
+        "author": "設計稿",
+        "version": 1
+    }
+}

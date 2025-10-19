@@ -1,0 +1,318 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 396d46625b0a13445b9ade4c40ae80df, type: 3}
+  m_Name: fire_1
+  m_EditorClassIdentifier: 
+  jutsuId: fire_1
+  displayName: "\u706B\u9041\xB7\u8C6A\u706B\u7403\u8853"
+  element: 1
+  category: 0
+  iconFallback: {fileID: 21300000, guid: 8f75099c04132b0498f639bcd0bec474, type: 3}
+  levels:
+  - level: 1
+    basePower: 100
+    chakraCost: 25
+    targetScope: 2
+    targetSelection: 0
+    attackPattern: 2
+    hitCount: 1
+    effectBindings: []
+    conditionalBindings: []
+    displayShort: "\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u3002"
+    displayFull: "Lv1\uFF1A\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=100\uFF0C\u6D88\u801725CP\u3002"
+    descriptionTemplate: "\u5C0D\u76EE\u6A19\u9020\u6210 {basePower} \u706B\u5C6C\u6027\u50B7\u5BB3\uFF08\u7BC4\u570D\uFF1A{targetScope}\uFF09\uFF0C\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 100
+    - key: chakraCost
+      value: 25
+    - key: targetScope
+      value: Medium
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 2
+    basePower: 130
+    chakraCost: 30
+    targetScope: 2
+    targetSelection: 0
+    attackPattern: 2
+    hitCount: 1
+    effectBindings:
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 0
+      duration: 1
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u5C0D\u547D\u4E2D\u76EE\u6A19\u9644\u52A0 Burning\uFF081 \u56DE\u5408\uFF09\uFF1BBurning
+        \u7684\u7D30\u7BC0\u7531 SkillEffect asset \u5B9A\u7FA9\u3002"
+    conditionalBindings: []
+    displayShort: "\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u71C3\u71D2(1\u56DE\u5408)\u3002"
+    displayFull: "Lv2\uFF1A\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u5F8C\u5C0D\u6575\u4EBA\u65BD\u52A0\u3010\u71C3\u71D2\u3011(1\u56DE\u5408)\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=130\uFF0C\u6D88\u801730CP\u3002"
+    descriptionTemplate: "\u5C0D\u76EE\u6A19\u9020\u6210 {basePower} \u706B\u5C6C\u6027\u50B7\u5BB3\uFF08\u7BC4\u570D\uFF1A{targetScope}\uFF09\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\uFF0C\u6D88\u8017 {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 130
+    - key: chakraCost
+      value: 30
+    - key: targetScope
+      value: Medium
+    - key: burnDuration
+      value: 1
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 3
+    basePower: 160
+    chakraCost: 35
+    targetScope: 2
+    targetSelection: 0
+    attackPattern: 2
+    hitCount: 1
+    effectBindings:
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 0
+      duration: 1
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: 
+    - effect: {fileID: 11400000, guid: a712f0a7e90028f4a94fd8f6523727ae, type: 2}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u5C11\u91CF\u591A\u71D2 I\uFF1A\u5728 damage \u8A08\u7B97\u968E\u6BB5\u4EE5
+        (\u539F\u59CBCP - \u5BE6\u969BCP) * 1.1 \u52A0\u5165\u6700\u7D42\u50B7\u5BB3\uFF0C\u9700
+        runtime \u914D\u5408\u516C\u5F0F\u5BE6\u4F5C\u3002"
+    conditionalBindings: []
+    displayShort: "\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u71C3\u71D2(1\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u5C11\u91CF\u591A\u71D2I\u3002"
+    displayFull: "Lv3\uFF1A\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u5F8C\u5C0D\u6575\u4EBA\u65BD\u52A0\u3010\u71C3\u71D2\u3011(1\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2I\u3011\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=160\uFF0C\u6D88\u801735CP\u3002"
+    descriptionTemplate: "\u5C0D\u76EE\u6A19\u9020\u6210 {basePower} \u706B\u5C6C\u6027\u50B7\u5BB3\uFF08\u7BC4\u570D\uFF1A{targetScope}\uFF09\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\uFF1B\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2I\u3011\uFF0C\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 160
+    - key: chakraCost
+      value: 35
+    - key: targetScope
+      value: Medium
+    - key: burnDuration
+      value: 1
+    - key: smallBurnFormula
+      value: "(\u539F\u59CBCP - \u5BE6\u969BCP) * 1.1"
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 4
+    basePower: 190
+    chakraCost: 40
+    targetScope: 2
+    targetSelection: 0
+    attackPattern: 2
+    hitCount: 1
+    effectBindings:
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 0
+      duration: 2
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: 
+    - effect: {fileID: 11400000, guid: fea2878b2f6c7c6459429e9425c94f8b, type: 2}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u5C11\u91CF\u591A\u71D2 II\uFF1A\u5728 damage \u8A08\u7B97\u968E\u6BB5\u4EE5
+        (\u539F\u59CBCP - \u5BE6\u969BCP) * 1.3 \u52A0\u5165\u6700\u7D42\u50B7\u5BB3\uFF0C\u9700
+        runtime \u914D\u5408\u516C\u5F0F\u5BE6\u4F5C\u3002"
+    conditionalBindings: []
+    displayShort: "\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u71C3\u71D2(2\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u5C11\u91CF\u591A\u71D2II\u3002"
+    displayFull: "Lv4\uFF1A\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u5F8C\u5C0D\u6575\u4EBA\u65BD\u52A0\u3010\u71C3\u71D2\u3011(2\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2II\u3011\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=190\uFF0C\u6D88\u801740CP\u3002"
+    descriptionTemplate: "\u5C0D\u76EE\u6A19\u9020\u6210 {basePower} \u706B\u5C6C\u6027\u50B7\u5BB3\uFF08\u7BC4\u570D\uFF1A{targetScope}\uFF09\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\uFF1B\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2II\u3011\uFF0C\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 190
+    - key: chakraCost
+      value: 40
+    - key: targetScope
+      value: Medium
+    - key: burnDuration
+      value: 2
+    - key: smallBurnFormula
+      value: "(\u539F\u59CBCP - \u5BE6\u969BCP) * 1.3"
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 5
+    basePower: 220
+    chakraCost: 45
+    targetScope: 4
+    targetSelection: 0
+    attackPattern: 2
+    hitCount: 1
+    effectBindings:
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 0
+      duration: 3
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: 
+    - effect: {fileID: 11400000, guid: 8b7f385796e0718409a2cceb8ac49ed2, type: 2}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u5C11\u91CF\u591A\u71D2 III\uFF1A\u5728 damage \u8A08\u7B97\u968E\u6BB5\u4EE5
+        (\u539F\u59CBCP - \u5BE6\u969BCP) * 1.5 \u52A0\u5165\u6700\u7D42\u50B7\u5BB3\uFF0C\u9700
+        runtime \u914D\u5408\u516C\u5F0F\u5BE6\u4F5C\u3002"
+    conditionalBindings: []
+    displayShort: "\u9020\u6210\u5927\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u71C3\u71D2(3\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u5C11\u91CF\u591A\u71D2III\u3002"
+    displayFull: "Lv5\uFF1A\u9020\u6210\u5927\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\u5F8C\u5C0D\u6575\u4EBA\u65BD\u52A0\u3010\u71C3\u71D2\u3011(3\u56DE\u5408)\uFF0C\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2III\u3011\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=220\uFF0C\u6D88\u801745CP\u3002"
+    descriptionTemplate: "\u5C0D\u76EE\u6A19\u9020\u6210 {basePower} \u706B\u5C6C\u6027\u50B7\u5BB3\uFF08\u7BC4\u570D\uFF1A{targetScope}\uFF09\uFF0C\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\uFF1B\u672C\u6B21\u50B7\u5BB3\u89F8\u767C\u3010\u5C11\u91CF\u591A\u71D2III\u3011\uFF0C\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 220
+    - key: chakraCost
+      value: 45
+    - key: targetScope
+      value: Large
+    - key: burnDuration
+      value: 3
+    - key: smallBurnFormula
+      value: "(\u539F\u59CBCP - \u5BE6\u969BCP) * 1.5"
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  sealSequence: 0500000007000000080000000b0000000600000002000000
+  sealTimeLimit: 15
+  iconSet: {fileID: 11400000, guid: 589c7c2868b82fe4c92c5fde435efd19, type: 2}
+  designNotes: "\u706B\u7CFB\u521D\u59CB\u5FCD\u8853\u3002Lv1\uFF1A\u9020\u6210\u4E2D\u7BC4\u570D\u706B\u7130\u50B7\u5BB3\uFF08\u7121\u984D\u5916\u6548\u679C\uFF09\u3002Lv2+\uFF1A\u5C0D\u547D\u4E2D\u76EE\u6A19\u9644\u52A0
+    Burning\uFF1BLv3~5 \u984D\u5916\u89F8\u767C SmallBurnBoost_I/II/III\u3002"

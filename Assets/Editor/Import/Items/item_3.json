@@ -1,0 +1,28 @@
+﻿{
+    "itemId": "item_3",
+    "displayName": "爆破符特製版",
+    "description": "當觸發【爆炸】時，額外施加 1 層【起爆符】（持續 2 回合）。",
+    "type": "Passive",
+    "iconPath": "Assets/Images/Items/special_explosion_talisman.png",
+    "isStackable": false,
+    "maxStacks": 1,
+    "effects": [
+        {
+            "effectId": "on_explosion_apply_detonation_talisman",
+            "effectType": "ApplyStatusOnTrigger",
+            "trigger": "Explosion",
+            "statusId": "detonation_talisman",
+            "stacks": 1,
+            "duration": 2,
+            "scope": "Target",
+            "activation": "Passive",
+            "stackable": false,
+            "notes": "當持有者或其技能觸發 Explosion 時，對該目標額外施加 1 層「起爆符」，持續 2 回合（請確認專案中有對應的 status id: detonation_talisman）。"
+        }
+    ],
+    "meta": {
+        "rarity": "Rare",
+        "author": "設計稿",
+        "version": 1
+    }
+}

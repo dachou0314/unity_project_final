@@ -1,0 +1,23 @@
+﻿{
+    "effectId": "BurnImmunity",
+    "skillName": "抗燒結界",
+    "description": "對【燃燒】免疫，並在套用時立即清除當前的【燃燒】狀態。",
+    "effectType": "Buff",
+    "effectClassification": "Buff",
+    "affectsDamageFormula": false,
+    "damagePerTurn": 0,
+    "defenseModifier": 0,
+    "chakraChange": 0,
+    "damageMultiplier": 1.0,
+    "healthRestore": 0,
+    "chakraRestore": 0,
+    "formulaHint": "套用時會清除現有燃燒；在持續期間內免疫燃燒相關的觸發與 DOT（由 runtime 檢查 immunities）。",
+    "icon": null,
+    "notes": "此 effect 為 Buff。匯入器會將欄位寫入 SkillEffectDataSO。實際的『清除燃燒』與『免疫燃燒』邏輯需由 battle runtime 在套用/事件階段處理。",
+    "clearsStatuses": [
+        "Burning"
+    ],
+    "immunities": [
+        "Burning"
+    ]
+}

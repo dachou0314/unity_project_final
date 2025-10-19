@@ -1,0 +1,510 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 396d46625b0a13445b9ade4c40ae80df, type: 3}
+  m_Name: fire_6
+  m_EditorClassIdentifier: 
+  jutsuId: fire_6
+  displayName: "\u706B\u9041\xB7\u711A\u7A7A\u8972"
+  element: 1
+  category: 0
+  iconFallback: {fileID: 21300000, guid: 09548781e5878934d962e571281df103, type: 3}
+  levels:
+  - level: 1
+    basePower: 70
+    chakraCost: 20
+    targetScope: 1
+    targetSelection: 1
+    attackPattern: 3
+    hitCount: 2
+    effectBindings:
+    - effect: {fileID: 0}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 0.6
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u6642\u5C07\u5C6C\u6027\u500D\u7387\u50B7\u5BB3\u8ABF\u6574
+        +(-0.4)\uFF0C\u7B49\u540C\u65BC\u4E58\u4EE5 0.6\u3002\u6B64\u8A2D\u5B9A\u5728\u50B7\u5BB3\u8A08\u7B97\u968E\u6BB5\u751F\u6548\u3002"
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 1
+      duration: 1
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u5F8C\u5C0D\u8A72\u547D\u4E2D\u76EE\u6A19\u65BD\u52A0
+        \u71C3\u71D2 (1 \u56DE\u5408)\u3002"
+    conditionalBindings: []
+    displayShort: "\u6BCF\u6B21\u50B7\u5BB3\u70BA 60%\uFF0C\u96A8\u6A5F\u5C0D\u6575\u9020\u6210
+      2 \u6B21\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u65BD\u52A0\u71C3\u71D2(1\u56DE\u5408)\u3002"
+    displayFull: "Lv1\uFF1A\u6BCF\u6B21\u9020\u6210\u7684\u50B7\u5BB3\u964D\u81F3
+      60%\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210 2 \u6B21\u706B\u7130\u50B7\u5BB3\u5F8C\u65BD\u52A0\u3010\u71C3\u71D2\u3011(1\u56DE\u5408)\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=70\uFF08\u767C\u5C042\u6B21\uFF09\uFF0C\u6D88\u801720CP\u3002"
+    descriptionTemplate: "\u5C0D\u96A8\u6A5F\u76EE\u6A19\u9020\u6210 {hitCount} \u6B21\u706B\u5C6C\u6027\u50B7\u5BB3\uFF0C\u6BCF\u6B21\u50B7\u5BB3\u70BA\u57FA\u790E\u7684
+      {hitRatioPercent}%\uFF08\u7531 extraDamageAdd \u8868\u793A\uFF09\uFF1B\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\u3002\u6D88\u8017 {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 70
+    - key: hitCount
+      value: 2
+    - key: hitRatioPercent
+      value: 60
+    - key: burnDuration
+      value: 1
+    - key: chakraCost
+      value: 20
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 2
+    basePower: 80
+    chakraCost: 25
+    targetScope: 1
+    targetSelection: 1
+    attackPattern: 3
+    hitCount: 3
+    effectBindings:
+    - effect: {fileID: 0}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 0.6
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u6642\u5C07\u5C6C\u6027\u500D\u7387\u50B7\u5BB3\u8ABF\u6574
+        +(-0.4)\uFF0C\u5728\u50B7\u5BB3\u8A08\u7B97\u968E\u6BB5\u751F\u6548\u3002"
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 1
+      duration: 2
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u5F8C\u5C0D\u8A72\u547D\u4E2D\u76EE\u6A19\u65BD\u52A0
+        \u71C3\u71D2 (2 \u56DE\u5408)\u3002"
+    conditionalBindings: []
+    displayShort: "\u6BCF\u6B21\u50B7\u5BB3\u70BA 60%\uFF0C\u96A8\u6A5F\u5C0D\u6575\u9020\u6210
+      3 \u6B21\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u65BD\u52A0\u71C3\u71D2(2\u56DE\u5408)\u3002"
+    displayFull: "Lv2\uFF1A\u6BCF\u6B21\u9020\u6210\u7684\u50B7\u5BB3\u964D\u81F3
+      60%\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210 3 \u6B21\u706B\u7130\u50B7\u5BB3\u5F8C\u65BD\u52A0\u3010\u71C3\u71D2\u3011(2\u56DE\u5408)\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=80\uFF08\u767C\u5C043\u6B21\uFF09\uFF0C\u6D88\u801725CP\u3002"
+    descriptionTemplate: "\u5C0D\u96A8\u6A5F\u76EE\u6A19\u9020\u6210 {hitCount} \u6B21\u706B\u5C6C\u6027\u50B7\u5BB3\uFF0C\u6BCF\u6B21\u50B7\u5BB3\u70BA\u57FA\u790E\u7684
+      {hitRatioPercent}%\uFF1B\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\u3002\u6D88\u8017 {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 80
+    - key: hitCount
+      value: 3
+    - key: hitRatioPercent
+      value: 60
+    - key: burnDuration
+      value: 2
+    - key: chakraCost
+      value: 25
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 3
+    basePower: 90
+    chakraCost: 30
+    targetScope: 1
+    targetSelection: 1
+    attackPattern: 3
+    hitCount: 3
+    effectBindings:
+    - effect: {fileID: 0}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 0.6
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u6642\u50B7\u5BB3\u4E58\u4EE50.6\uFF08extraDamageAdd
+        = -0.4\uFF09\uFF0C\u5728\u50B7\u5BB3\u8A08\u7B97\u968E\u6BB5\u751F\u6548\u3002"
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 1
+      duration: 3
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u5F8C\u5C0D\u8A72\u547D\u4E2D\u76EE\u6A19\u65BD\u52A0
+        \u71C3\u71D2 (3 \u56DE\u5408)\u3002"
+    conditionalBindings:
+    - condition:
+        conditionType: 2
+        statusId: 
+        itemId: 
+        hpRatio: 0.3
+      trueBindings:
+      - effect: {fileID: 11400000, guid: af7896d4cec18b442b330e85c1187adb, type: 2}
+        mode: 0
+        timing: 1
+        overrideDuration: 0
+        duration: 1
+        procChance: 1
+        isComputedDamage: 0
+        damagePerBurn: 0
+        hasStatusUseAlternate: 0
+        hasStatusCheck: 
+        damagePerBurnIfHasStatus: 0
+        burningOffsetIfHasStatus: 0
+        hasStatusChecksList: []
+        damagePerStatusIfHasList: 
+        statusToReduceIfHas: []
+        statusReduceAmountIfHas: 
+        removeTargetStatusAfterComputed: 
+        removeDebuffsFromCasterAfterComputed: 0
+        debuffsToRemoveFromCaster: []
+        applyToCaster: 1
+        extraDamageMultiplier: 1
+        notes: "\u7576\u65BD\u8853\u8005\u8840\u91CF < 30% \u6642\uFF0C\u7D66\u4E88\u65BD\u8853\u8005\u5FC5\u5B9A\u7206\u64CA\uFF08\u5728\u653B\u64CA\u8A08\u7B97\u524D\u5957\u7528\u4EE5\u5F71\u97FF\u672C\u6B21\u591A\u6BB5\u50B7\u5BB3\uFF09\u3002"
+      falseBindings: []
+      removeTargetStatusOnTrue: 0
+      statusToRemoveOnTrue: 
+    displayShort: "\u6BCF\u6B21\u50B7\u5BB3\u70BA 60%\uFF0C\u96A8\u6A5F\u5C0D\u6575\u9020\u6210
+      3 \u6B21\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u65BD\u52A0\u71C3\u71D2(3\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF<30%\uFF0C\u5FC5\u5B9A\u7206\u64CA\u3002"
+    displayFull: "Lv3\uFF1A\u6BCF\u6B21\u9020\u6210\u7684\u50B7\u5BB3\u964D\u81F3
+      60%\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210 3 \u6B21\u706B\u7130\u50B7\u5BB3\u5F8C\u65BD\u52A0\u3010\u71C3\u71D2\u3011(3\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF
+      < 30% \u5247\u5FC5\u5B9A\u89F8\u767C\u7206\u64CA\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=90\uFF08\u767C\u5C043\u6B21\uFF09\uFF0C\u6D88\u801730CP\u3002"
+    descriptionTemplate: "\u5C0D\u96A8\u6A5F\u76EE\u6A19\u9020\u6210 {hitCount} \u6B21\u706B\u5C6C\u6027\u50B7\u5BB3\uFF0C\u6BCF\u6B21\u70BA
+      {hitRatioPercent}%\uFF1B\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF\u4F4E\u65BC {hpThresholdPercent}%\uFF0C\u672C\u6B21\u65BD\u653E\u4FDD\u8B49\u7206\u64CA\u3002\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 90
+    - key: hitCount
+      value: 3
+    - key: hitRatioPercent
+      value: 60
+    - key: burnDuration
+      value: 3
+    - key: hpThresholdPercent
+      value: 30
+    - key: chakraCost
+      value: 30
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 4
+    basePower: 100
+    chakraCost: 35
+    targetScope: 1
+    targetSelection: 1
+    attackPattern: 3
+    hitCount: 4
+    effectBindings:
+    - effect: {fileID: 0}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 0.6
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u6642\u50B7\u5BB3\u4E58\u4EE50.6\uFF08extraDamageAdd
+        = -0.4\uFF09\uFF0C\u5728\u50B7\u5BB3\u8A08\u7B97\u968E\u6BB5\u751F\u6548\u3002"
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 1
+      duration: 4
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u5F8C\u5C0D\u8A72\u547D\u4E2D\u76EE\u6A19\u65BD\u52A0
+        \u71C3\u71D2 (4 \u56DE\u5408)\u3002"
+    conditionalBindings:
+    - condition:
+        conditionType: 2
+        statusId: 
+        itemId: 
+        hpRatio: 0.4
+      trueBindings:
+      - effect: {fileID: 11400000, guid: af7896d4cec18b442b330e85c1187adb, type: 2}
+        mode: 0
+        timing: 1
+        overrideDuration: 0
+        duration: 1
+        procChance: 1
+        isComputedDamage: 0
+        damagePerBurn: 0
+        hasStatusUseAlternate: 0
+        hasStatusCheck: 
+        damagePerBurnIfHasStatus: 0
+        burningOffsetIfHasStatus: 0
+        hasStatusChecksList: []
+        damagePerStatusIfHasList: 
+        statusToReduceIfHas: []
+        statusReduceAmountIfHas: 
+        removeTargetStatusAfterComputed: 
+        removeDebuffsFromCasterAfterComputed: 0
+        debuffsToRemoveFromCaster: []
+        applyToCaster: 1
+        extraDamageMultiplier: 1
+        notes: "\u7576\u65BD\u8853\u8005\u8840\u91CF < 40% \u6642\uFF0C\u7D66\u4E88\u65BD\u8853\u8005\u5FC5\u5B9A\u7206\u64CA\uFF08\u5728\u653B\u64CA\u8A08\u7B97\u524D\u5957\u7528\u4EE5\u5F71\u97FF\u672C\u6B21\u591A\u6BB5\u50B7\u5BB3\uFF09\u3002"
+      falseBindings: []
+      removeTargetStatusOnTrue: 0
+      statusToRemoveOnTrue: 
+    displayShort: "\u6BCF\u6B21\u50B7\u5BB3\u70BA 60%\uFF0C\u96A8\u6A5F\u5C0D\u6575\u9020\u6210
+      4 \u6B21\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u65BD\u52A0\u71C3\u71D2(4\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF<40%\uFF0C\u5FC5\u5B9A\u7206\u64CA\u3002"
+    displayFull: "Lv4\uFF1A\u6BCF\u6B21\u9020\u6210\u7684\u50B7\u5BB3\u964D\u81F3
+      60%\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210 4 \u6B21\u706B\u7130\u50B7\u5BB3\u5F8C\u65BD\u52A0\u3010\u71C3\u71D2\u3011(4\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF
+      < 40% \u5247\u5FC5\u5B9A\u89F8\u767C\u7206\u64CA\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=100\uFF08\u767C\u5C044\u6B21\uFF09\uFF0C\u6D88\u801735CP\u3002"
+    descriptionTemplate: "\u5C0D\u96A8\u6A5F\u76EE\u6A19\u9020\u6210 {hitCount} \u6B21\u706B\u5C6C\u6027\u50B7\u5BB3\uFF0C\u6BCF\u6B21\u70BA
+      {hitRatioPercent}%\uFF1B\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF\u4F4E\u65BC {hpThresholdPercent}%\uFF0C\u672C\u6B21\u65BD\u653E\u4FDD\u8B49\u7206\u64CA\u3002\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 100
+    - key: hitCount
+      value: 4
+    - key: hitRatioPercent
+      value: 60
+    - key: burnDuration
+      value: 4
+    - key: hpThresholdPercent
+      value: 40
+    - key: chakraCost
+      value: 35
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  - level: 5
+    basePower: 110
+    chakraCost: 40
+    targetScope: 1
+    targetSelection: 1
+    attackPattern: 3
+    hitCount: 5
+    effectBindings:
+    - effect: {fileID: 0}
+      mode: 2
+      timing: 1
+      overrideDuration: 0
+      duration: 0
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 0.6
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u6642\u50B7\u5BB3\u4E58\u4EE50.6\uFF08extraDamageAdd
+        = -0.4\uFF09\uFF0C\u5728\u50B7\u5BB3\u8A08\u7B97\u968E\u6BB5\u751F\u6548\u3002"
+    - effect: {fileID: 11400000, guid: ed7b7934ea9d55a4bb0b7b09b99a04be, type: 2}
+      mode: 0
+      timing: 0
+      overrideDuration: 1
+      duration: 5
+      procChance: 1
+      isComputedDamage: 0
+      damagePerBurn: 0
+      hasStatusUseAlternate: 0
+      hasStatusCheck: 
+      damagePerBurnIfHasStatus: 0
+      burningOffsetIfHasStatus: 0
+      hasStatusChecksList: []
+      damagePerStatusIfHasList: 
+      statusToReduceIfHas: []
+      statusReduceAmountIfHas: 
+      removeTargetStatusAfterComputed: 
+      removeDebuffsFromCasterAfterComputed: 0
+      debuffsToRemoveFromCaster: []
+      applyToCaster: 0
+      extraDamageMultiplier: 1
+      notes: "\u6BCF\u6B21\u547D\u4E2D\u5F8C\u5C0D\u8A72\u547D\u4E2D\u76EE\u6A19\u65BD\u52A0
+        \u71C3\u71D2 (5 \u56DE\u5408)\u3002"
+    conditionalBindings:
+    - condition:
+        conditionType: 2
+        statusId: 
+        itemId: 
+        hpRatio: 0.5
+      trueBindings:
+      - effect: {fileID: 11400000, guid: af7896d4cec18b442b330e85c1187adb, type: 2}
+        mode: 0
+        timing: 1
+        overrideDuration: 0
+        duration: 1
+        procChance: 1
+        isComputedDamage: 0
+        damagePerBurn: 0
+        hasStatusUseAlternate: 0
+        hasStatusCheck: 
+        damagePerBurnIfHasStatus: 0
+        burningOffsetIfHasStatus: 0
+        hasStatusChecksList: []
+        damagePerStatusIfHasList: 
+        statusToReduceIfHas: []
+        statusReduceAmountIfHas: 
+        removeTargetStatusAfterComputed: 
+        removeDebuffsFromCasterAfterComputed: 0
+        debuffsToRemoveFromCaster: []
+        applyToCaster: 1
+        extraDamageMultiplier: 1
+        notes: "\u7576\u65BD\u8853\u8005\u8840\u91CF < 50% \u6642\uFF0C\u7D66\u4E88\u65BD\u8853\u8005\u5FC5\u5B9A\u7206\u64CA\uFF08\u5728\u653B\u64CA\u8A08\u7B97\u524D\u5957\u7528\u4EE5\u5F71\u97FF\u672C\u6B21\u591A\u6BB5\u50B7\u5BB3\uFF09\u3002"
+      falseBindings: []
+      removeTargetStatusOnTrue: 0
+      statusToRemoveOnTrue: 
+    displayShort: "\u6BCF\u6B21\u50B7\u5BB3\u70BA 60%\uFF0C\u96A8\u6A5F\u5C0D\u6575\u9020\u6210
+      5 \u6B21\u706B\u7130\u50B7\u5BB3\uFF0C\u547D\u4E2D\u5F8C\u65BD\u52A0\u71C3\u71D2(5\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF<50%\uFF0C\u5FC5\u5B9A\u7206\u64CA\u3002"
+    displayFull: "Lv5\uFF1A\u6BCF\u6B21\u9020\u6210\u7684\u50B7\u5BB3\u964D\u81F3
+      60%\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210 5 \u6B21\u706B\u7130\u50B7\u5BB3\u5F8C\u65BD\u52A0\u3010\u71C3\u71D2\u3011(5\u56DE\u5408)\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF
+      < 50% \u5247\u5FC5\u5B9A\u89F8\u767C\u7206\u64CA\u3002\u5FCD\u8853\u57FA\u790E\u50B7\u5BB3=110\uFF08\u767C\u5C045\u6B21\uFF09\uFF0C\u6D88\u801740CP\u3002"
+    descriptionTemplate: "\u5C0D\u96A8\u6A5F\u76EE\u6A19\u9020\u6210 {hitCount} \u6B21\u706B\u5C6C\u6027\u50B7\u5BB3\uFF0C\u6BCF\u6B21\u70BA
+      {hitRatioPercent}%\uFF1B\u547D\u4E2D\u5F8C\u9644\u52A0\u3010\u71C3\u71D2\u3011{burnDuration}
+      \u56DE\u5408\u3002\u82E5\u65BD\u8853\u8005\u8840\u91CF\u4F4E\u65BC {hpThresholdPercent}%\uFF0C\u672C\u6B21\u65BD\u653E\u4FDD\u8B49\u7206\u64CA\u3002\u6D88\u8017
+      {chakraCost} CP\u3002"
+    templateTokens:
+    - key: basePower
+      value: 110
+    - key: hitCount
+      value: 5
+    - key: hitRatioPercent
+      value: 60
+    - key: burnDuration
+      value: 5
+    - key: hpThresholdPercent
+      value: 50
+    - key: chakraCost
+      value: 40
+    firstUseHasOverride: 0
+    firstUseChakraCostOverride: 0
+    firstUseIsFree: 0
+  sealSequence: 09000000010000000b000000070000000800000000000000
+  sealTimeLimit: 15
+  iconSet: {fileID: 11400000, guid: 11a2da771632f2d48898e5aeb7d6b35f, type: 2}
+  designNotes: "\u711A\u7A7A\u8972\uFF1A\u6BCF\u6B21\u547D\u4E2D\u50B7\u5BB3\u70BA\u57FA\u790E\u7684
+    60%\uFF08\u4F7F\u7528 extraDamageAdd = -0.4 \u8868\u793A\uFF09\uFF0C\u5C0D\u6575\u4EBA\u96A8\u6A5F\u9020\u6210\u591A\u6B21\u706B\u7130\u50B7\u5BB3\u4E26\u4F7F\u5176\u71C3\u71D2\u3002\u4F4E\u8840\u91CF\u6642\u53EF\u4FDD\u8B49\u9020\u6210\u7206\u64CA\uFF08\u7B49\u7D1A\u9580\u6ABB\u4E0D\u540C\uFF09\u3002\u71C3\u71D2\u70BA\u653B\u64CA\u5F8C\u65BD\u52A0\uFF1B\u7206\u64CA\u70BA\u653B\u64CA\u524D\u751F\u6548\u3002"
